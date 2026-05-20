@@ -1,0 +1,437 @@
+2026-05-20 10:04:01.51 Server      Microsoft SQL Server 2022 (RTM-CU24) (KB5080999) - 16.0.4245.2 (X64) 
+	Feb 25 2026 15:01:38 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+2026-05-20 10:04:01.52 Server      UTC adjustment: 0:00
+2026-05-20 10:04:01.52 Server      (c) Microsoft Corporation.
+2026-05-20 10:04:01.52 Server      All rights reserved.
+2026-05-20 10:04:01.52 Server      Server process ID is 476.
+2026-05-20 10:04:01.53 Server      Logging SQL Server messages in file '/var/opt/mssql/log/errorlog'.
+2026-05-20 10:04:01.53 Server      Registry startup parameters: 
+	 -d /var/opt/mssql/data/master.mdf
+	 -l /var/opt/mssql/data/mastlog.ldf
+	 -e /var/opt/mssql/log/errorlog
+2026-05-20 10:04:01.55 Server      SQL Server detected 1 sockets with 4 cores per socket and 8 logical processors per socket, 8 total logical processors; using 8 logical processors based on SQL Server licensing. This is an informational message; no user action is required.
+2026-05-20 10:04:01.55 Server      SQL Server is starting at normal priority base (=7). This is an informational message only. No user action is required.
+2026-05-20 10:04:01.56 Server      Detected 4674 MB of RAM, 3691 MB of available memory, 3691 MB of available page file. This is an informational message; no user action is required.
+2026-05-20 10:04:01.56 Server      Using conventional memory in the memory manager.
+2026-05-20 10:04:01.56 Server      Detected pause instruction latency: 24 cycles.
+2026-05-20 10:04:01.57 Server      SQL Server detected the following NUMA node configuration (NUMA Node number 0, Processor Group number 0, CPU Mask 0x00000000000000ff).
+2026-05-20 10:04:01.57 Server      Page exclusion bitmap is enabled.
+2026-05-20 10:04:01.64 Server      Buffer pool extension is not supported on Linux platform.
+2026-05-20 10:04:01.65 Server      Buffer Pool: Allocating 8388608 bytes for 582555 hashPages.
+2026-05-20 10:04:01.92 Server      Buffer pool extension is already disabled. No action is necessary.
+2026-05-20 10:04:02.70 Server      Installing Client TLS certificates to the store.
+2026-05-20 10:04:02.72 Server      CPU vectorization level(s) detected:  SSE SSE2 SSE3 SSSE3 SSE41 SSE42 AVX AVX2 POPCNT BMI1 BMI2
+2026-05-20 10:04:02.81 Server      Successfully initialized the TLS configuration. Allowed TLS protocol versions are ['1.0 1.1 1.2']. Allowed TLS ciphers are ['ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-ECDSA-AES256-SHA:ECDHE-ECDSA-AES128-SHA:AES256-GCM-SHA384:AES128-GCM-SHA256:AES256-SHA256:AES128-SHA256:AES256-SHA:AES128-SHA:!DHE-RSA-AES256-GCM-SHA384:!DHE-RSA-AES128-GCM-SHA256:!DHE-RSA-AES256-SHA:!DHE-RSA-AES128-SHA'].
+2026-05-20 10:04:02.86 Server      Query Store settings initialized with enabled = 1, 
+2026-05-20 10:04:02.89 Server      The maximum number of dedicated administrator connections for this instance is '1'
+2026-05-20 10:04:02.90 Server      Node configuration: node 0: CPU mask: 0x00000000000000ff:0 Active CPU mask: 0x00000000000000ff:0. This message provides a description of the NUMA configuration for this computer. This is an informational message only. No user action is required.
+2026-05-20 10:04:02.96 Server      Using dynamic lock allocation.  Initial allocation of 2500 Lock blocks and 5000 Lock Owner blocks per node.  This is an informational message only.  No user action is required.
+2026-05-20 10:04:03.10 Server      In-Memory OLTP initialized on lowend machine.
+2026-05-20 10:04:03.13 Server      CLR version v4.0.30319 loaded.
+2026-05-20 10:04:03.65 Server      [INFO] Created Extended Events session 'hkenginexesession'
+2026-05-20 10:04:03.67 Server      Database Instant File Initialization: enabled. For security and performance considerations see the topic 'Database Instant File Initialization' in SQL Server Books Online. This is an informational message only. No user action is required.
+2026-05-20 10:04:03.78 Server      Total Log Writer threads: 2. This is an informational message; no user action is required.
+2026-05-20 10:04:03.82 Server      clflushopt is selected for pmem flush operation.
+2026-05-20 10:04:03.83 Server      Software Usage Metrics is disabled.
+2026-05-20 10:04:03.89 spid27s     [1]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:03.91 spid27s     Starting up database 'master'.
+2026-05-20 10:04:04.63 Server      Common language runtime (CLR) functionality initialized.
+2026-05-20 10:04:05.06 spid27s     65 transactions rolled forward in database 'master' (1:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:05.10 spid27s     0 transactions rolled back in database 'master' (1:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:05.12 spid27s     Recovery is writing a checkpoint in database 'master' (1). This is an informational message only. No user action is required.
+2026-05-20 10:04:05.40 spid27s     [32762]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:05.42 spid27s     Starting up database 'model_replicatedmaster'.
+2026-05-20 10:04:05.41 spid30s     [32767]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:05.44 spid30s     Starting up database 'mssqlsystemresource'.
+2026-05-20 10:04:05.45 spid30s     The resource database build version is 16.00.4245. This is an informational message only. No user action is required.
+2026-05-20 10:04:05.50 spid30s     [3]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:05.51 spid30s     Starting up database 'model'.
+2026-05-20 10:04:06.55 Server      External governance manager initialized
+2026-05-20 10:04:06.90 spid27s     Converting database 'model_replicatedmaster' from version 927 to the current version 957.
+2026-05-20 10:04:06.91 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 927 to version 928.
+2026-05-20 10:04:06.93 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 928 to version 929.
+2026-05-20 10:04:07.14 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 929 to version 930.
+2026-05-20 10:04:07.18 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 930 to version 931.
+2026-05-20 10:04:07.22 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 931 to version 932.
+2026-05-20 10:04:07.23 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 932 to version 933.
+2026-05-20 10:04:07.25 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 933 to version 934.
+2026-05-20 10:04:07.27 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 934 to version 935.
+2026-05-20 10:04:07.29 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 935 to version 936.
+2026-05-20 10:04:07.30 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 936 to version 937.
+2026-05-20 10:04:07.32 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 937 to version 938.
+2026-05-20 10:04:07.34 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 938 to version 939.
+2026-05-20 10:04:07.35 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 939 to version 940.
+2026-05-20 10:04:07.37 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 940 to version 941.
+2026-05-20 10:04:07.39 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 941 to version 942.
+2026-05-20 10:04:07.41 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 942 to version 943.
+2026-05-20 10:04:07.76 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 943 to version 944.
+2026-05-20 10:04:07.78 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 944 to version 945.
+2026-05-20 10:04:07.80 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 945 to version 946.
+2026-05-20 10:04:07.82 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 946 to version 947.
+2026-05-20 10:04:07.84 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 947 to version 948.
+2026-05-20 10:04:07.86 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 948 to version 949.
+2026-05-20 10:04:07.88 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 949 to version 950.
+2026-05-20 10:04:07.90 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 950 to version 951.
+2026-05-20 10:04:07.95 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 951 to version 952.
+2026-05-20 10:04:07.97 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 952 to version 953.
+2026-05-20 10:04:08.09 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 953 to version 954.
+2026-05-20 10:04:08.11 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 954 to version 955.
+2026-05-20 10:04:08.13 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 955 to version 956.
+2026-05-20 10:04:08.18 spid27s     Database 'model_replicatedmaster' running the upgrade step from version 956 to version 957.
+2026-05-20 10:04:08.29 spid27s     [32761]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:08.29 spid27s     Starting up database 'model_msdb'.
+2026-05-20 10:04:09.07 spid37s     A self-generated certificate was successfully loaded for encryption.
+2026-05-20 10:04:09.08 spid37s     Server is listening on [ 'any' <ipv6> 1433] accept sockets 1.
+2026-05-20 10:04:09.08 spid37s     Server is listening on [ 'any' <ipv4> 1433] accept sockets 1.
+2026-05-20 10:04:09.09 Server      Server is listening on [ ::1 <ipv6> 1434] accept sockets 1.
+2026-05-20 10:04:09.09 Server      Server is listening on [ 127.0.0.1 <ipv4> 1434] accept sockets 1.
+2026-05-20 10:04:09.10 Server      Dedicated admin connection support was established for listening locally on port 1434.
+2026-05-20 10:04:09.11 spid37s     Server is listening on [ ::1 <ipv6> 1431] accept sockets 1.
+2026-05-20 10:04:09.12 spid37s     Server is listening on [ 127.0.0.1 <ipv4> 1431] accept sockets 1.
+2026-05-20 10:04:09.14 spid37s     SQL Server is now ready for client connections. This is an informational message; no user action is required.
+2026-05-20 10:04:09.26 spid27s     Converting database 'model_msdb' from version 927 to the current version 957.
+2026-05-20 10:04:09.26 spid27s     Database 'model_msdb' running the upgrade step from version 927 to version 928.
+2026-05-20 10:04:09.28 spid27s     Database 'model_msdb' running the upgrade step from version 928 to version 929.
+2026-05-20 10:04:09.38 spid27s     Database 'model_msdb' running the upgrade step from version 929 to version 930.
+2026-05-20 10:04:09.42 spid27s     Database 'model_msdb' running the upgrade step from version 930 to version 931.
+2026-05-20 10:04:09.55 spid27s     Database 'model_msdb' running the upgrade step from version 931 to version 932.
+2026-05-20 10:04:09.57 spid27s     Database 'model_msdb' running the upgrade step from version 932 to version 933.
+2026-05-20 10:04:09.59 spid27s     Database 'model_msdb' running the upgrade step from version 933 to version 934.
+2026-05-20 10:04:09.61 spid27s     Database 'model_msdb' running the upgrade step from version 934 to version 935.
+2026-05-20 10:04:09.63 spid27s     Database 'model_msdb' running the upgrade step from version 935 to version 936.
+2026-05-20 10:04:09.65 spid27s     Database 'model_msdb' running the upgrade step from version 936 to version 937.
+2026-05-20 10:04:09.66 spid27s     Database 'model_msdb' running the upgrade step from version 937 to version 938.
+2026-05-20 10:04:09.68 spid27s     Database 'model_msdb' running the upgrade step from version 938 to version 939.
+2026-05-20 10:04:09.70 spid27s     Database 'model_msdb' running the upgrade step from version 939 to version 940.
+2026-05-20 10:04:09.72 spid27s     Database 'model_msdb' running the upgrade step from version 940 to version 941.
+2026-05-20 10:04:09.75 spid27s     Database 'model_msdb' running the upgrade step from version 941 to version 942.
+2026-05-20 10:04:09.77 spid27s     Database 'model_msdb' running the upgrade step from version 942 to version 943.
+2026-05-20 10:04:09.95 spid27s     Database 'model_msdb' running the upgrade step from version 943 to version 944.
+2026-05-20 10:04:09.97 spid27s     Database 'model_msdb' running the upgrade step from version 944 to version 945.
+2026-05-20 10:04:10.09 spid27s     Database 'model_msdb' running the upgrade step from version 945 to version 946.
+2026-05-20 10:04:10.11 spid27s     Database 'model_msdb' running the upgrade step from version 946 to version 947.
+2026-05-20 10:04:10.13 spid27s     Database 'model_msdb' running the upgrade step from version 947 to version 948.
+2026-05-20 10:04:10.14 spid27s     Database 'model_msdb' running the upgrade step from version 948 to version 949.
+2026-05-20 10:04:10.16 spid27s     Database 'model_msdb' running the upgrade step from version 949 to version 950.
+2026-05-20 10:04:10.17 spid27s     Database 'model_msdb' running the upgrade step from version 950 to version 951.
+2026-05-20 10:04:10.21 spid27s     Database 'model_msdb' running the upgrade step from version 951 to version 952.
+2026-05-20 10:04:10.22 spid27s     Database 'model_msdb' running the upgrade step from version 952 to version 953.
+2026-05-20 10:04:10.25 spid27s     Database 'model_msdb' running the upgrade step from version 953 to version 954.
+2026-05-20 10:04:10.27 spid27s     Database 'model_msdb' running the upgrade step from version 954 to version 955.
+2026-05-20 10:04:10.28 spid27s     Database 'model_msdb' running the upgrade step from version 955 to version 956.
+2026-05-20 10:04:10.53 spid27s     Database 'model_msdb' running the upgrade step from version 956 to version 957.
+2026-05-20 10:04:11.07 spid41s     Attribute synchronization initialized
+2026-05-20 10:04:11.07 spid41s     Attribute synchronization manager initialized
+2026-05-20 10:04:11.08 spid27s     Resource governor reconfiguration succeeded.
+2026-05-20 10:04:11.09 spid27s     SQL Server Audit is starting the audits. This is an informational message. No user action is required.
+2026-05-20 10:04:11.10 spid27s     SQL Server Audit has started the audits. This is an informational message. No user action is required.
+2026-05-20 10:04:12.08 spid27s     SQL Trace ID 1 was started by login "sa".
+2026-05-20 10:04:12.10 spid27s     Server name is '32850165_SK_A'. This is an informational message only. No user action is required.
+2026-05-20 10:04:12.14 spid30s     Clearing tempdb database.
+2026-05-20 10:04:12.15 spid64s     [4]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:12.15 spid71s     Always On: The availability replica manager is starting. This is an informational message only. No user action is required.
+2026-05-20 10:04:12.15 spid66s     [6]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:12.15 spid65s     [5]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:12.15 spid68s     [8]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:12.15 spid67s     [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:12.15 spid70s     [9]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:12.16 spid73s     [10]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:12.16 spid64s     Starting up database 'msdb'.
+2026-05-20 10:04:12.16 spid71s     Always On: The availability replica manager is waiting for the instance of SQL Server to allow client connections. This is an informational message only. No user action is required.
+2026-05-20 10:04:12.17 spid66s     Starting up database 'ProjectDB_Lab6'.
+2026-05-20 10:04:12.18 spid65s     Starting up database 'bookstore'.
+2026-05-20 10:04:12.18 spid68s     Starting up database 'distribution'.
+2026-05-20 10:04:12.19 spid67s     Starting up database 'ProjectDB_Lab2'.
+2026-05-20 10:04:12.20 spid70s     Starting up database 'bookstore_Mirror'.
+2026-05-20 10:04:12.20 spid73s     Starting up database 'Lab7'.
+2026-05-20 10:04:12.21 spid66s     RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [6]
+2026-05-20 10:04:12.21 spid65s     RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [5]
+2026-05-20 10:04:12.21 spid68s     RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [8]
+2026-05-20 10:04:12.22 spid67s     RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 10:04:12.22 spid70s     RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [9]
+2026-05-20 10:04:12.22 spid73s     RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [10]
+2026-05-20 10:04:12.23 spid66s     RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 6.
+2026-05-20 10:04:12.23 spid65s     RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 5.
+2026-05-20 10:04:12.23 spid68s     RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 8.
+2026-05-20 10:04:12.23 spid67s     RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 10:04:12.24 spid70s     RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 9.
+2026-05-20 10:04:12.24 spid73s     RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 10.
+2026-05-20 10:04:13.87 spid28s     Using 'dbghelp.dll' version '4.0.5'
+2026-05-20 10:04:14.05 spid65s     Parallel redo is started for database 'bookstore' with worker pool size [4].
+2026-05-20 10:04:14.07 spid66s     Parallel redo is started for database 'ProjectDB_Lab6' with worker pool size [4].
+2026-05-20 10:04:14.07 spid64s     106 transactions rolled forward in database 'msdb' (4:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.07 spid73s     Parallel redo is started for database 'Lab7' with worker pool size [4].
+2026-05-20 10:04:14.07 spid67s     Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 10:04:14.08 spid70s     Parallel redo is started for database 'bookstore_Mirror' with worker pool size [4].
+2026-05-20 10:04:14.12 spid65s     1 transactions rolled forward in database 'bookstore' (5:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.16 spid27s     0 transactions rolled back in database 'msdb' (4:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.16 spid73s     73 transactions rolled forward in database 'Lab7' (10:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.16 spid27s     Recovery is writing a checkpoint in database 'msdb' (4). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.19 spid66s     1 transactions rolled forward in database 'ProjectDB_Lab6' (6:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.21 spid67s     81 transactions rolled forward in database 'ProjectDB_Lab2' (7:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.24 spid64s     0 transactions rolled back in database 'bookstore' (5:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.24 spid64s     Recovery is writing a checkpoint in database 'bookstore' (5). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.25 spid73s     0 transactions rolled back in database 'ProjectDB_Lab6' (6:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.26 spid73s     Recovery is writing a checkpoint in database 'ProjectDB_Lab6' (6). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.26 spid70s     CHECKDB for database 'bookstore_Mirror' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 10:04:14.26 spid66s     CHECKDB for database 'ProjectDB_Lab6' finished without errors on 2026-05-19 17:27:48.027 (local time). This is an informational message only; no user action is required.
+2026-05-20 10:04:14.27 spid70s     0 transactions rolled back in database 'Lab7' (10:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.27 spid66s     Recovery is writing a checkpoint in database 'bookstore_Mirror' (9). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.27 spid64s     Parallel redo is shutdown for database 'bookstore' with worker pool size [4].
+2026-05-20 10:04:14.28 spid70s     Recovery is writing a checkpoint in database 'Lab7' (10). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.28 spid64s     0 transactions rolled back in database 'ProjectDB_Lab2' (7:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.28 spid73s     Parallel redo is shutdown for database 'ProjectDB_Lab6' with worker pool size [4].
+2026-05-20 10:04:14.29 spid65s     CHECKDB for database 'bookstore' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 10:04:14.29 spid64s     Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 10:04:14.30 spid66s     Parallel redo is shutdown for database 'bookstore_Mirror' with worker pool size [4].
+2026-05-20 10:04:14.31 spid70s     Parallel redo is shutdown for database 'Lab7' with worker pool size [4].
+2026-05-20 10:04:14.33 spid68s     Parallel redo is started for database 'distribution' with worker pool size [4].
+2026-05-20 10:04:14.39 spid68s     382 transactions rolled forward in database 'distribution' (8:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.42 spid27s     0 transactions rolled back in database 'distribution' (8:0). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.42 spid27s     Recovery is writing a checkpoint in database 'distribution' (8). This is an informational message only. No user action is required.
+2026-05-20 10:04:14.45 spid27s     Parallel redo is shutdown for database 'distribution' with worker pool size [4].
+2026-05-20 10:04:15.17 spid30s     [2]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:04:15.18 spid30s     Starting up database 'tempdb'.
+2026-05-20 10:04:21.10 spid30s     The tempdb database has 8 data file(s).
+2026-05-20 10:04:21.12 spid66s     The Service Broker endpoint is in disabled or stopped state.
+2026-05-20 10:04:21.13 spid66s     Server is listening on [ 'any' <ipv6> 5022] accept sockets 1.
+2026-05-20 10:04:21.14 spid66s     Server is listening on [ 'any' <ipv4> 5022] accept sockets 1.
+2026-05-20 10:04:21.14 spid66s     The Database Mirroring endpoint is now listening for connections.
+2026-05-20 10:04:21.16 spid66s     Service Broker manager has started.
+2026-05-20 10:04:21.16 spid27s     Recovery is complete. This is an informational message only. No user action is required.
+2026-05-20 10:04:21.20 spid27s     Launched startup procedure 'sp_MSrepl_startup'.
+2026-05-20 10:04:22.45 spid79      Attempting to load library 'xpsqlbot.dll' into memory. This is an informational message only. No user action is required.
+2026-05-20 10:04:22.46 spid79      Using 'xpsqlbot.dll' version '2022.160.4245' to execute extended stored procedure 'xp_qv'. This is an informational message only; no user action is required.
+2026-05-20 10:04:22.55 spid79      Attempting to load library 'xpstar.dll' into memory. This is an informational message only. No user action is required.
+2026-05-20 10:04:22.60 spid79      Using 'xpstar.dll' version '2022.160.4245' to execute extended stored procedure 'xp_sqlagent_notify'. This is an informational message only; no user action is required.
+2026-05-20 10:05:49.62 spid65      Setting database option SINGLE_USER to ON for database 'bookstore'.
+2026-05-20 10:07:41.62 Logon       Error: 18456, Severity: 14, State: 38.
+2026-05-20 10:07:41.62 Logon       Login failed for user 'sa'. Reason: Failed to open the explicitly specified database 'bookstore'. [CLIENT: 172.25.0.5]
+2026-05-20 10:09:32.49 spid51      Attempting to load library 'xplog70.dll' into memory. This is an informational message only. No user action is required.
+2026-05-20 10:09:32.51 spid51      Using 'xplog70.dll' version '2022.160.4245' to execute extended stored procedure 'xp_msver'. This is an informational message only; no user action is required.
+2026-05-20 10:16:20.89 spid61      Setting database option SINGLE_USER to ON for database 'bookstore'.
+2026-05-20 10:17:27.63 spid52      Setting database option SINGLE_USER to ON for database 'bookstore'.
+2026-05-20 10:26:32.13 spid56      Setting database option SINGLE_USER to ON for database 'bookstore'.
+2026-05-20 10:26:33.60 spid56      [5]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:26:33.61 spid56      Starting up database 'bookstore'.
+2026-05-20 10:26:33.62 spid56      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [5]
+2026-05-20 10:26:33.62 spid56      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 5.
+2026-05-20 10:26:34.11 spid56      Parallel redo is started for database 'bookstore' with worker pool size [4].
+2026-05-20 10:26:34.15 spid56      Parallel redo is shutdown for database 'bookstore' with worker pool size [4].
+2026-05-20 10:54:57.08 spid53      Setting database option SINGLE_USER to ON for database 'bookstore'.
+2026-05-20 10:54:58.37 spid53      [5]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:54:58.38 spid53      Starting up database 'bookstore'.
+2026-05-20 10:54:58.38 spid53      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [5]
+2026-05-20 10:54:58.38 spid53      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 5.
+2026-05-20 10:54:58.75 spid53      Parallel redo is started for database 'bookstore' with worker pool size [4].
+2026-05-20 10:54:58.79 spid53      Parallel redo is shutdown for database 'bookstore' with worker pool size [4].
+2026-05-20 10:57:59.27 spid52      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 10:57:59.80 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 10:57:59.80 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 10:57:59.80 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 10:57:59.80 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 10:58:00.18 spid52      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 10:58:00.20 spid52      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:04:01.46 spid29s     [DevOpsSnapshotTelemetryTask] Evaluating the background task.
+2026-05-20 11:06:47.43 spid74      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:06:47.43 spid74      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:06:47.43 spid74      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:06:47.44 spid74      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:06:47.79 spid74      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:06:48.88 spid74      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:06:48.88 spid74      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:06:48.88 spid74      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:06:48.88 spid74      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:06:49.25 spid74      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:06:49.41 spid74      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:06:49.51 spid74      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:06:50.45 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:06:50.51 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:06:50.56 Backup      RESTORE DATABASE successfully processed 882 pages in 0.577 seconds (11.935 MB/sec).
+2026-05-20 11:08:28.75 spid52      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:08:28.80 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:08:28.81 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:08:28.81 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:08:28.81 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:08:29.11 spid52      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 11:08:29.13 spid52      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:08:30.67 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:08:30.67 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:08:30.68 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:08:30.68 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:08:31.06 spid52      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:08:31.23 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:08:31.23 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:08:31.23 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:08:31.23 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:08:31.62 spid52      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:08:31.65 spid52      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:08:31.67 spid52      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:08:32.27 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:08:32.33 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:08:32.35 Backup      RESTORE DATABASE successfully processed 882 pages in 0.109 seconds (63.180 MB/sec).
+2026-05-20 11:10:02.72 spid52      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:10:02.80 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:10:02.81 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:10:02.81 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:10:02.81 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:10:03.26 spid52      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 11:10:03.28 spid52      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:10:05.36 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:10:05.36 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:10:05.36 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:10:05.37 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:10:05.77 spid52      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:10:05.97 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:10:05.98 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:10:05.98 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:10:05.98 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:10:06.45 spid52      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:10:06.48 spid52      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:10:06.50 spid52      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:10:07.14 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:10:07.19 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:10:07.21 Backup      RESTORE DATABASE successfully processed 882 pages in 0.106 seconds (64.969 MB/sec).
+2026-05-20 11:11:19.80 spid52      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:11:19.85 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:11:19.86 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:11:19.86 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:11:19.86 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:11:20.15 spid52      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 11:11:20.16 spid52      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:11:21.70 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:11:21.70 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:11:21.70 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:11:21.71 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:11:22.06 spid52      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:11:22.23 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:11:22.23 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:11:22.23 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:11:22.24 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:11:22.59 spid52      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:11:22.62 spid52      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:11:22.64 spid52      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:11:23.26 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:11:23.32 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:11:23.34 Backup      RESTORE DATABASE successfully processed 882 pages in 0.122 seconds (56.448 MB/sec).
+2026-05-20 11:12:26.72 spid52      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:12:26.77 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:12:26.77 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:12:26.77 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:12:26.77 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:12:27.06 spid52      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 11:12:27.07 spid52      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:12:28.57 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:12:28.57 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:12:28.57 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:12:28.57 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:12:28.92 spid52      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:12:29.08 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:12:29.08 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:12:29.08 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:12:29.08 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:12:29.43 spid52      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:12:29.45 spid52      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:12:29.47 spid52      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:12:30.05 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:12:30.11 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:12:30.12 Backup      RESTORE DATABASE successfully processed 882 pages in 0.109 seconds (63.180 MB/sec).
+2026-05-20 11:13:28.00 spid52      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:13:28.05 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:13:28.05 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:13:28.06 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:13:28.06 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:13:28.35 spid52      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 11:13:28.37 spid52      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:13:29.85 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:13:29.85 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:13:29.85 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:13:29.85 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:13:30.21 spid52      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:13:30.38 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:13:30.38 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:13:30.38 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:13:30.38 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:13:30.76 spid52      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:13:30.79 spid52      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:13:30.80 spid52      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:13:31.42 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:13:31.47 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:13:31.49 Backup      RESTORE DATABASE successfully processed 882 pages in 0.110 seconds (62.606 MB/sec).
+2026-05-20 11:15:22.67 spid57      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:15:22.72 spid57      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:15:22.72 spid57      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:15:22.72 spid57      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:15:22.73 spid57      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:15:23.04 spid57      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 11:15:23.06 spid57      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:15:24.85 spid57      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:15:24.85 spid57      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:15:24.85 spid57      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:15:24.85 spid57      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:15:25.26 spid57      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:15:25.42 spid57      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:15:25.42 spid57      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:15:25.43 spid57      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:15:25.43 spid57      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:15:25.94 spid57      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:15:25.97 spid57      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:15:25.99 spid57      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:15:26.62 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:15:26.68 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:15:26.70 Backup      RESTORE DATABASE successfully processed 882 pages in 0.118 seconds (58.362 MB/sec).
+2026-05-20 11:17:00.46 spid57      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:17:00.51 spid57      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:17:00.51 spid57      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:17:00.52 spid57      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:17:00.52 spid57      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:17:00.84 spid57      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 11:17:00.85 spid57      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:17:02.36 spid53      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:17:02.36 spid53      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:17:02.36 spid53      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:17:02.37 spid53      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:17:02.74 spid53      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:17:02.91 spid53      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:17:02.91 spid53      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:17:02.91 spid53      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:17:02.91 spid53      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:17:03.38 spid53      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:17:03.40 spid53      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:17:03.42 spid53      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:17:04.18 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:17:04.23 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:17:04.25 Backup      RESTORE DATABASE successfully processed 882 pages in 0.118 seconds (58.362 MB/sec).
+2026-05-20 11:18:06.52 spid52      Setting database option EMERGENCY to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:18:06.59 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:18:06.59 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:18:06.59 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:18:06.59 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:18:06.90 spid52      The database 'ProjectDB_Lab2' is marked EMERGENCY_MODE and is in a state that does not allow recovery to be run.
+2026-05-20 11:18:06.91 spid52      Setting database option SINGLE_USER to ON for database 'ProjectDB_Lab2'.
+2026-05-20 11:18:08.43 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:18:08.44 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:18:08.44 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:18:08.44 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:18:08.81 spid52      The database 'ProjectDB_Lab2' is marked RESTORING and is in a state that does not allow recovery to be run.
+2026-05-20 11:18:09.00 spid52      [7]. Feature Status: PVS: 0. CTR: 0. ConcurrentPFSUpdate: 1. ConcurrentGAMUpdate: 1. ConcurrentSGAMUpdate: 1, CleanupUnderUserTransaction: 0. TranLevelPVS: 0
+2026-05-20 11:18:09.01 spid52      Starting up database 'ProjectDB_Lab2'.
+2026-05-20 11:18:09.01 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries called for database ID: [7]
+2026-05-20 11:18:09.01 spid52      RemoveStaleDbEntries: Cleanup of stale DB entries skipped because master db is not memory optimized. DbId: 7.
+2026-05-20 11:18:09.40 spid52      Parallel redo is started for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:18:09.43 spid52      Parallel redo is shutdown for database 'ProjectDB_Lab2' with worker pool size [4].
+2026-05-20 11:18:09.45 spid52      CHECKDB for database 'ProjectDB_Lab2' finished without errors on 2026-05-19 19:32:46.707 (local time). This is an informational message only; no user action is required.
+2026-05-20 11:18:10.11 Backup      Restore is complete on database 'ProjectDB_Lab2'.  The database is now available.
+2026-05-20 11:18:10.18 Backup      Database was restored: Database: ProjectDB_Lab2, creation date(time): 2026/05/19(19:18:43), first LSN: 43:992:1, last LSN: 43:1016:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_base.bak'}). Informational message. No user action required.
+2026-05-20 11:18:10.20 Backup      RESTORE DATABASE successfully processed 882 pages in 0.111 seconds (62.042 MB/sec).
+2026-05-20 11:19:12.11 spid58      Audit: Server Audit: 65536, Initialized and Assigned State: NOT_STARTED
+2026-05-20 11:19:12.19 spid58      Audit: Server Audit: 65536, Initialized and Assigned State: STARTED
+2026-05-20 11:19:12.83 spid58      [TDE] Database ID: [5]: Setting DBTABLE DEK from 0x0000000000000000 -> 0x0000000FA7791970.
+2026-05-20 11:19:12.94 spid58      Setting database option ENCRYPTION to ON for database 'bookstore'.
+2026-05-20 11:19:12.95 spid9s      [TDE] Database ID: [2]: Setting DBTABLE DEK from 0x0000000000000000 -> 0x0000000F8F13D120.
+2026-05-20 11:19:12.95 spid9s      Beginning database encryption scan for database 'bookstore'.
+2026-05-20 11:19:14.97 Backup      Database backed up. Database: bookstore, creation date(time): 2026/05/20(10:54:57), pages dumped: 5069, first LSN: 43:240:643, last LSN: 43:536:1, number of dump devices: 1, device information: (FILE=1, TYPE=DISK: {'/var/opt/mssql/backup/bookstore_TDE.bak'}). This is an informational message only. No user action is required.
+2026-05-20 11:19:15.01 Backup      BACKUP DATABASE successfully processed 5019 pages in 1.196 seconds (32.781 MB/sec).
+2026-05-20 11:19:15.62 spid9s      Database encryption scan for database 'bookstore' is complete.

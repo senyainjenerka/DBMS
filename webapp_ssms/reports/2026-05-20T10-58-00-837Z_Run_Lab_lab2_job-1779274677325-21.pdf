@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 1634 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run Lab: lab2) Tj
+T*
+(Lab: lab2) Tj
+T*
+(Job ID: job-1779274677325-21) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 3.512) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action run-) Tj
+T*
+(lab -Lab lab2) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-lab",?  "lab": "lab2",?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([13:57:58] [ERR]  Container mailhog Running ) Tj
+T*
+([13:57:58] [ERR]  Container sql3 Running ) Tj
+T*
+([13:57:58] [ERR]  Container sql1 Running ) Tj
+T*
+([13:57:58] [ERR]  Container sql2 Running ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([13:57:57] [OUT] [13:57:57] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([13:57:58] [ERR]  Container mailhog Running ) Tj
+T*
+([13:57:58] [ERR]  Container sql3 Running ) Tj
+T*
+([13:57:58] [ERR]  Container sql1 Running ) Tj
+T*
+([13:57:58] [ERR]  Container sql2 Running ) Tj
+T*
+([13:57:58] [OUT] [13:57:58] [INFO] SQL ready: sql1) Tj
+T*
+([13:57:58] [OUT] [13:57:58] [INFO] SQL ready: sql2) Tj
+T*
+([13:57:58] [OUT] [13:57:58] [INFO] SQL ready: sql3) Tj
+T*
+([13:57:58] [OUT] [13:57:58] [WARN] ProjectDB_Lab2 state is 'ONLINE'. ForceRecreate=true: ???????? ?????? ?????) Tj
+T*
+(????????? baseline ??? lab2...) Tj
+T*
+([13:58:00] [OUT] Changed database context to 'master'.) Tj
+T*
+([13:58:00] [OUT] [13:58:00] [WARN] ?????? ????????????? ????? ProjectDB_Lab2 ?? data/adddata...) Tj
+T*
+([13:58:00] [OUT] [13:58:00] [ERROR] ???? ?? ??????: E:\\univercity\\???? 2\\???????\\??????? ???? 2\\SQLQuery2.sql) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000001868 00000 n 
+0000000183 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1994
+%%EOF

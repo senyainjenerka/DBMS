@@ -1,0 +1,89 @@
+networks:
+  mirror_net:
+    driver: bridge
+
+services:
+  sql1:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sql1
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=P@ssw0rd2026Str0ng!
+      - MSSQL_PID=Developer
+      - MSSQL_AGENT_ENABLED=true
+      - MSSQL_AGENT_EMAIL_PROFILE=Lab7MailProfile
+    ports:
+      - "14331:1433"
+      - "5022:5022"
+    volumes:
+      - ./volumes/sql1/data:/var/opt/mssql/data
+      - ./volumes/sql1/tempdb:/var/opt/mssql/tempdb
+      - ./volumes/sql1/log:/var/opt/mssql/log
+      - ./volumes/sql1/secrets:/var/opt/mssql/secrets
+      - ./volumes/sql1/additionaldata:/var/opt/mssql/adddata
+      - ./volumes/shared/backup:/var/opt/mssql/backup
+    networks:
+      mirror_net:
+        aliases:
+          - sql1.localnet
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P P@ssw0rd2026Str0ng! -C -Q 'SELECT 1' || exit 1"]
+      interval: 10s
+      retries: 10
+
+  sql2:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sql2
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=P@ssw0rd2026Str0ng!
+      - MSSQL_PID=Developer
+      - MSSQL_AGENT_ENABLED=true
+    ports:
+      - "14332:1433"
+      - "5023:5022"
+    volumes:
+      - ./volumes/sql2/data:/var/opt/mssql/data
+      - ./volumes/sql2/secrets:/var/opt/mssql/secrets
+      - ./volumes/shared/backup:/var/opt/mssql/backup
+    networks:
+      mirror_net:
+        aliases:
+          - sql2.localnet
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P P@ssw0rd2026Str0ng! -C -Q 'SELECT 1' || exit 1"]
+      interval: 10s
+      retries: 10
+
+  sql3:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sql3
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=P@ssw0rd2026Str0ng!
+      - MSSQL_PID=Developer
+      - MSSQL_AGENT_ENABLED=true
+    ports:
+      - "14333:1433"
+      - "5024:5022"
+    volumes:
+      - ./volumes/sql3/data:/var/opt/mssql/data
+      - ./volumes/sql3/secrets:/var/opt/mssql/secrets
+      - ./volumes/shared/backup:/var/opt/mssql/backup
+    networks:
+      mirror_net:
+        aliases:
+          - sql3.localnet
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P P@ssw0rd2026Str0ng! -C -Q 'SELECT 1' || exit 1"]
+      interval: 10s
+      retries: 10 
+
+  mailhog:
+    image: mailhog/mailhog:latest
+    container_name: mailhog
+    ports:
+      - "8025:8025"
+      - "1025:1025"
+    networks:
+      - mirror_net

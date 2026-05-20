@@ -1,0 +1,370 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [4 0 R 6 0 R 8 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 5728 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run SQL: ???????/??????? ???? 5/repser2.sql) Tj
+T*
+(Lab: ???????) Tj
+T*
+(Job ID: job-1779218550499-11) Tj
+T*
+(Status: success) Tj
+T*
+(Exit Code: 0) Tj
+T*
+(Duration Seconds: 0.654) Tj
+T*
+(Command: docker exec -i sql2 /opt/mssql-tools18/bin/sqlcmd -C -S localhost,1433 -U sa -P *** -d bookstore -f 6) Tj
+T*
+(5001 -b -r1) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-script-sql",?  "relativePath": "???????/??????? ???? 5/repser2.sql",?  "connection": {?    "s) Tj
+T*
+(erver": "localhost",?    "port": 1433,?    "connectionMode": "container",?    "container": "sql2",?    "databa) Tj
+T*
+(se": "bookstore",?    "login": "sa",?    "password": "***"?  },?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([22:22:31] [ERR] Changed database context to 'bookstore'.) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([22:22:31] [ERR] Changed database context to 'bookstore'.) Tj
+T*
+([22:22:31] [OUT] user_id     email                                                                            ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 password_hash                                ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user_type            first_name                                                               ) Tj
+T*
+(                            last_name                                                                         ) Tj
+T*
+(                   created_at                             is_email_verified email_verified_at                 ) Tj
+T*
+(    ) Tj
+T*
+([22:22:31] [OUT] ----------- ---------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(---------------------------------------------------------------- ---------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(--------------- -------------------- -------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ----------------------------------------------------------------------------------) Tj
+T*
+(------------------ -------------------------------------- ----------------- ----------------------------------) Tj
+T*
+(----) Tj
+T*
+([22:22:31] [OUT]           1 john.doe@gmail.com                                                               ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 hashedpass123!                               ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user                 John                                                                     ) Tj
+T*
+(                            Doe                                                                               ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:22:31] [OUT]           2 anna.smith@yahoo.com                                                             ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 secure456#                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user                 Anna                                                                     ) Tj
+T*
+(                            Smith                                                                             ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 6773 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(0000) Tj
+T*
+([22:22:31] [OUT]           3 maria.writer@bk.ru                                                               ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 authorpass789                                ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                author               Maria                                                                    ) Tj
+T*
+(                            Ivanova                                                                           ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:22:31] [OUT]           4 alex.author@gmail.com                                                            ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 writer2025!                                  ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                author               Alex                                                                     ) Tj
+T*
+(                            Petrov                                                                            ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 0                                   ) Tj
+T*
+(NULL) Tj
+T*
+([22:22:31] [OUT]           5 moder@book.ru                                                                    ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 modpass321                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                moderator            Elena                                                                    ) Tj
+T*
+(                            Koval                                                                             ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:22:31] [OUT]           6 admin@bookstore.com                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 admin!2026                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                admin                Admin                                                                    ) Tj
+T*
+(                            Super                                                                             ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:22:31] [OUT]           7 kate.reader@mail.ru                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 readerpass                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user                 Kate                                                                     ) Tj
+T*
+(                            Brown                                                                             ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 0                                   ) Tj
+T*
+(NULL) Tj
+T*
+([22:22:31] [OUT]           8 victor.writer@ya.ru                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 victorhash                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2972 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(                                                                                                              ) Tj
+T*
+(                author               Victor                                                                   ) Tj
+T*
+(                            Lee                                                                               ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:22:31] [OUT]           9 sarah.moder@gmail.com                                                            ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 modhash999                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                moderator            Sarah                                                                    ) Tj
+T*
+(                            Connor                                                                            ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:22:31] [OUT]          10 bob.user@hotmail.com                                                             ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 bob123456                                    ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user                 Bob                                                                      ) Tj
+T*
+(                            Johnson                                                                           ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 0                                   ) Tj
+T*
+(NULL) Tj
+T*
+([22:22:31] [OUT] \(10 rows affected\)) Tj
+T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000005974 00000 n 
+0000000195 00000 n 
+0000012924 00000 n 
+0000006100 00000 n 
+0000016073 00000 n 
+0000013050 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+16199
+%%EOF

@@ -1,0 +1,483 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [4 0 R 6 0 R 8 0 R 10 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 3340 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run SQL: ???????/??????? ???? 5/mirroringser1b.sql) Tj
+T*
+(Lab: ???????) Tj
+T*
+(Job ID: job-1779219101613-25) Tj
+T*
+(Status: success) Tj
+T*
+(Exit Code: 0) Tj
+T*
+(Duration Seconds: 24.049) Tj
+T*
+(Command: docker exec -i sql1 /opt/mssql-tools18/bin/sqlcmd -C -S localhost,1433 -U sa -P *** -d master -f 6500) Tj
+T*
+(1 -b -r1) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-script-sql",?  "relativePath": "???????/??????? ???? 5/mirroringser1b.sql",?  "connection": {) Tj
+T*
+(?    "server": "localhost",?    "port": 1433,?    "connectionMode": "container",?    "container": "sql1",?    ) Tj
+T*
+("database": "master",?    "login": "sa",?    "password": "***"?  },?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([22:31:41] [ERR] Changed database context to 'master'.) Tj
+T*
+([22:31:41] [ERR] Database "bookstore_Mirror" is not configured for database mirroring.) Tj
+T*
+([22:31:42] [ERR] 5 percent processed.) Tj
+T*
+([22:31:42] [ERR] 10 percent processed.) Tj
+T*
+([22:31:42] [ERR] 15 percent processed.) Tj
+T*
+([22:31:42] [ERR] 20 percent processed.) Tj
+T*
+([22:31:42] [ERR] 25 percent processed.) Tj
+T*
+([22:31:42] [ERR] 30 percent processed.) Tj
+T*
+([22:31:42] [ERR] 35 percent processed.) Tj
+T*
+([22:31:42] [ERR] 40 percent processed.) Tj
+T*
+([22:31:42] [ERR] 45 percent processed.) Tj
+T*
+([22:31:42] [ERR] 50 percent processed.) Tj
+T*
+([22:31:42] [ERR] 55 percent processed.) Tj
+T*
+([22:31:42] [ERR] 60 percent processed.) Tj
+T*
+([22:31:42] [ERR] 65 percent processed.) Tj
+T*
+([22:31:42] [ERR] 70 percent processed.) Tj
+T*
+([22:31:42] [ERR] 75 percent processed.) Tj
+T*
+([22:31:42] [ERR] 80 percent processed.) Tj
+T*
+([22:31:42] [ERR] 85 percent processed.) Tj
+T*
+([22:31:42] [ERR] 90 percent processed.) Tj
+T*
+([22:31:42] [ERR] 95 percent processed.) Tj
+T*
+([22:31:42] [ERR] 100 percent processed.) Tj
+T*
+([22:31:42] [ERR] Processed 880 pages for database 'bookstore', file 'bookstore' on file 1.) Tj
+T*
+([22:31:42] [ERR] Processed 2 pages for database 'bookstore', file 'bookstore_log' on file 1.) Tj
+T*
+([22:31:42] [ERR] BACKUP DATABASE successfully processed 882 pages in 0.184 seconds \(37.427 MB/sec\).) Tj
+T*
+([22:31:45] [ERR] 5 percent processed.) Tj
+T*
+([22:31:45] [ERR] 10 percent processed.) Tj
+T*
+([22:31:45] [ERR] 15 percent processed.) Tj
+T*
+([22:31:45] [ERR] 20 percent processed.) Tj
+T*
+([22:31:45] [ERR] 25 percent processed.) Tj
+T*
+([22:31:45] [ERR] 30 percent processed.) Tj
+T*
+([22:31:45] [ERR] 35 percent processed.) Tj
+T*
+([22:31:45] [ERR] 40 percent processed.) Tj
+T*
+([22:31:45] [ERR] 45 percent processed.) Tj
+T*
+([22:31:45] [ERR] 50 percent processed.) Tj
+T*
+([22:31:45] [ERR] 55 percent processed.) Tj
+T*
+([22:31:45] [ERR] 60 percent processed.) Tj
+T*
+([22:31:45] [ERR] 65 percent processed.) Tj
+T*
+([22:31:45] [ERR] 70 percent processed.) Tj
+T*
+([22:31:45] [ERR] 75 percent processed.) Tj
+T*
+([22:31:45] [ERR] 80 percent processed.) Tj
+T*
+([22:31:45] [ERR] 85 percent processed.) Tj
+T*
+([22:31:45] [ERR] 90 percent processed.) Tj
+T*
+([22:31:45] [ERR] 95 percent processed.) Tj
+T*
+([22:31:45] [ERR] 100 percent processed.) Tj
+T*
+([22:31:45] [ERR] Processed 880 pages for database 'bookstore_Mirror', file 'bookstore' on file 1.) Tj
+T*
+([22:31:45] [ERR] Processed 2 pages for database 'bookstore_Mirror', file 'bookstore_log' on file 1.) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3624 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([22:31:45] [ERR] RESTORE DATABASE successfully processed 882 pages in 0.157 seconds \(43.864 MB/sec\).) Tj
+T*
+([22:31:45] [ERR] The file name 'bookstore_Mirror' has been set.) Tj
+T*
+([22:31:45] [ERR] The file name 'bookstore_Mirror_log' has been set.) Tj
+T*
+([22:31:45] [ERR] 5 percent processed.) Tj
+T*
+([22:31:45] [ERR] 10 percent processed.) Tj
+T*
+([22:31:45] [ERR] 15 percent processed.) Tj
+T*
+([22:31:45] [ERR] 20 percent processed.) Tj
+T*
+([22:31:45] [ERR] 25 percent processed.) Tj
+T*
+([22:31:45] [ERR] 30 percent processed.) Tj
+T*
+([22:31:45] [ERR] 35 percent processed.) Tj
+T*
+([22:31:45] [ERR] 40 percent processed.) Tj
+T*
+([22:31:45] [ERR] 45 percent processed.) Tj
+T*
+([22:31:45] [ERR] 50 percent processed.) Tj
+T*
+([22:31:45] [ERR] 55 percent processed.) Tj
+T*
+([22:31:45] [ERR] 60 percent processed.) Tj
+T*
+([22:31:45] [ERR] 65 percent processed.) Tj
+T*
+([22:31:45] [ERR] 70 percent processed.) Tj
+T*
+([22:31:45] [ERR] 75 percent processed.) Tj
+T*
+([22:31:45] [ERR] 80 percent processed.) Tj
+T*
+([22:31:45] [ERR] 85 percent processed.) Tj
+T*
+([22:31:45] [ERR] 90 percent processed.) Tj
+T*
+([22:31:45] [ERR] 95 percent processed.) Tj
+T*
+([22:31:45] [ERR] 100 percent processed.) Tj
+T*
+([22:31:45] [ERR] Processed 808 pages for database 'bookstore_Mirror', file 'bookstore_Mirror' on file 1.) Tj
+T*
+([22:31:45] [ERR] Processed 2 pages for database 'bookstore_Mirror', file 'bookstore_Mirror_log' on file 1.) Tj
+T*
+([22:31:45] [ERR] BACKUP DATABASE successfully processed 810 pages in 0.166 seconds \(38.097 MB/sec\).) Tj
+T*
+([22:31:45] [ERR] 14 percent processed.) Tj
+T*
+([22:31:45] [ERR] 29 percent processed.) Tj
+T*
+([22:31:45] [ERR] 44 percent processed.) Tj
+T*
+([22:31:45] [ERR] 59 percent processed.) Tj
+T*
+([22:31:45] [ERR] 74 percent processed.) Tj
+T*
+([22:31:45] [ERR] 88 percent processed.) Tj
+T*
+([22:31:45] [ERR] 100 percent processed.) Tj
+T*
+([22:31:45] [ERR] Processed 54 pages for database 'bookstore_Mirror', file 'bookstore_Mirror_log' on file 1.) Tj
+T*
+([22:31:45] [ERR] BACKUP LOG successfully processed 54 pages in 0.014 seconds \(30.133 MB/sec\).) Tj
+T*
+([22:32:05] [ERR] PARTNER on sql1 will be retried by lab_control after sql2 restore: The server network address) Tj
+T*
+( "TCP://sql2.localnet:5022" can not be reached or does not exist. Check the network address name and that the ) Tj
+T*
+(ports for the local and remote endpoints are operational.) Tj
+T*
+([22:32:05] [ERR] WITNESS on sql1 will be retried by lab_control after sql2 restore: Database "bookstore_Mirror) Tj
+T*
+(" is not configured for database mirroring.) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([22:31:41] [ERR] Changed database context to 'master'.) Tj
+T*
+([22:31:41] [ERR] Database "bookstore_Mirror" is not configured for database mirroring.) Tj
+T*
+([22:31:42] [ERR] 5 percent processed.) Tj
+T*
+([22:31:42] [ERR] 10 percent processed.) Tj
+T*
+([22:31:42] [ERR] 15 percent processed.) Tj
+T*
+([22:31:42] [ERR] 20 percent processed.) Tj
+T*
+([22:31:42] [ERR] 25 percent processed.) Tj
+T*
+([22:31:42] [ERR] 30 percent processed.) Tj
+T*
+([22:31:42] [ERR] 35 percent processed.) Tj
+T*
+([22:31:42] [ERR] 40 percent processed.) Tj
+T*
+([22:31:42] [ERR] 45 percent processed.) Tj
+T*
+([22:31:42] [ERR] 50 percent processed.) Tj
+T*
+([22:31:42] [ERR] 55 percent processed.) Tj
+T*
+([22:31:42] [ERR] 60 percent processed.) Tj
+T*
+([22:31:42] [ERR] 65 percent processed.) Tj
+T*
+([22:31:42] [ERR] 70 percent processed.) Tj
+T*
+([22:31:42] [ERR] 75 percent processed.) Tj
+T*
+([22:31:42] [ERR] 80 percent processed.) Tj
+T*
+([22:31:42] [ERR] 85 percent processed.) Tj
+T*
+([22:31:42] [ERR] 90 percent processed.) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3677 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([22:31:42] [ERR] 95 percent processed.) Tj
+T*
+([22:31:42] [ERR] 100 percent processed.) Tj
+T*
+([22:31:42] [ERR] Processed 880 pages for database 'bookstore', file 'bookstore' on file 1.) Tj
+T*
+([22:31:42] [ERR] Processed 2 pages for database 'bookstore', file 'bookstore_log' on file 1.) Tj
+T*
+([22:31:42] [ERR] BACKUP DATABASE successfully processed 882 pages in 0.184 seconds \(37.427 MB/sec\).) Tj
+T*
+([22:31:45] [ERR] 5 percent processed.) Tj
+T*
+([22:31:45] [ERR] 10 percent processed.) Tj
+T*
+([22:31:45] [ERR] 15 percent processed.) Tj
+T*
+([22:31:45] [ERR] 20 percent processed.) Tj
+T*
+([22:31:45] [ERR] 25 percent processed.) Tj
+T*
+([22:31:45] [ERR] 30 percent processed.) Tj
+T*
+([22:31:45] [ERR] 35 percent processed.) Tj
+T*
+([22:31:45] [ERR] 40 percent processed.) Tj
+T*
+([22:31:45] [ERR] 45 percent processed.) Tj
+T*
+([22:31:45] [ERR] 50 percent processed.) Tj
+T*
+([22:31:45] [ERR] 55 percent processed.) Tj
+T*
+([22:31:45] [ERR] 60 percent processed.) Tj
+T*
+([22:31:45] [ERR] 65 percent processed.) Tj
+T*
+([22:31:45] [ERR] 70 percent processed.) Tj
+T*
+([22:31:45] [ERR] 75 percent processed.) Tj
+T*
+([22:31:45] [ERR] 80 percent processed.) Tj
+T*
+([22:31:45] [ERR] 85 percent processed.) Tj
+T*
+([22:31:45] [ERR] 90 percent processed.) Tj
+T*
+([22:31:45] [ERR] 95 percent processed.) Tj
+T*
+([22:31:45] [ERR] 100 percent processed.) Tj
+T*
+([22:31:45] [ERR] Processed 880 pages for database 'bookstore_Mirror', file 'bookstore' on file 1.) Tj
+T*
+([22:31:45] [ERR] Processed 2 pages for database 'bookstore_Mirror', file 'bookstore_log' on file 1.) Tj
+T*
+([22:31:45] [ERR] RESTORE DATABASE successfully processed 882 pages in 0.157 seconds \(43.864 MB/sec\).) Tj
+T*
+([22:31:45] [ERR] The file name 'bookstore_Mirror' has been set.) Tj
+T*
+([22:31:45] [ERR] The file name 'bookstore_Mirror_log' has been set.) Tj
+T*
+([22:31:45] [ERR] 5 percent processed.) Tj
+T*
+([22:31:45] [ERR] 10 percent processed.) Tj
+T*
+([22:31:45] [ERR] 15 percent processed.) Tj
+T*
+([22:31:45] [ERR] 20 percent processed.) Tj
+T*
+([22:31:45] [ERR] 25 percent processed.) Tj
+T*
+([22:31:45] [ERR] 30 percent processed.) Tj
+T*
+([22:31:45] [ERR] 35 percent processed.) Tj
+T*
+([22:31:45] [ERR] 40 percent processed.) Tj
+T*
+([22:31:45] [ERR] 45 percent processed.) Tj
+T*
+([22:31:45] [ERR] 50 percent processed.) Tj
+T*
+([22:31:45] [ERR] 55 percent processed.) Tj
+T*
+([22:31:45] [ERR] 60 percent processed.) Tj
+T*
+([22:31:45] [ERR] 65 percent processed.) Tj
+T*
+([22:31:45] [ERR] 70 percent processed.) Tj
+T*
+([22:31:45] [ERR] 75 percent processed.) Tj
+T*
+([22:31:45] [ERR] 80 percent processed.) Tj
+T*
+([22:31:45] [ERR] 85 percent processed.) Tj
+T*
+([22:31:45] [ERR] 90 percent processed.) Tj
+T*
+([22:31:45] [ERR] 95 percent processed.) Tj
+T*
+([22:31:45] [ERR] 100 percent processed.) Tj
+T*
+([22:31:45] [ERR] Processed 808 pages for database 'bookstore_Mirror', file 'bookstore_Mirror' on file 1.) Tj
+T*
+([22:31:45] [ERR] Processed 2 pages for database 'bookstore_Mirror', file 'bookstore_Mirror_log' on file 1.) Tj
+T*
+([22:31:45] [ERR] BACKUP DATABASE successfully processed 810 pages in 0.166 seconds \(38.097 MB/sec\).) Tj
+T*
+([22:31:45] [ERR] 14 percent processed.) Tj
+T*
+([22:31:45] [ERR] 29 percent processed.) Tj
+T*
+([22:31:45] [ERR] 44 percent processed.) Tj
+T*
+([22:31:45] [ERR] 59 percent processed.) Tj
+T*
+([22:31:45] [ERR] 74 percent processed.) Tj
+T*
+([22:31:45] [ERR] 88 percent processed.) Tj
+T*
+([22:31:45] [ERR] 100 percent processed.) Tj
+T*
+([22:31:45] [ERR] Processed 54 pages for database 'bookstore_Mirror', file 'bookstore_Mirror_log' on file 1.) Tj
+T*
+([22:31:45] [ERR] BACKUP LOG successfully processed 54 pages in 0.014 seconds \(30.133 MB/sec\).) Tj
+T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 1433 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([22:32:05] [ERR] PARTNER on sql1 will be retried by lab_control after sql2 restore: The server network address) Tj
+T*
+( "TCP://sql2.localnet:5022" can not be reached or does not exist. Check the network address name and that the ) Tj
+T*
+(ports for the local and remote endpoints are operational.) Tj
+T*
+([22:32:05] [ERR] WITNESS on sql1 will be retried by lab_control after sql2 restore: Database "bookstore_Mirror) Tj
+T*
+(" is not configured for database mirroring.) Tj
+T*
+([22:32:05] [OUT] name                                                                                         ) Tj
+T*
+(                                    state_desc                                                   recovery_mode) Tj
+T*
+(l_desc                                         ) Tj
+T*
+([22:32:05] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(----------------------------------- ------------------------------------------------------------ -------------) Tj
+T*
+(-----------------------------------------------) Tj
+T*
+([22:32:05] [OUT] bookstore_Mirror                                                                             ) Tj
+T*
+(                                    ONLINE                                                       FULL         ) Tj
+T*
+(                                               ) Tj
+T*
+([22:32:05] [OUT] \(1 rows affected\)) Tj
+T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000003593 00000 n 
+0000000202 00000 n 
+0000007394 00000 n 
+0000003719 00000 n 
+0000011248 00000 n 
+0000007520 00000 n 
+0000012859 00000 n 
+0000011374 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+12987
+%%EOF

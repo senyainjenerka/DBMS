@@ -1,0 +1,465 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [4 0 R 6 0 R 8 0 R 10 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 4915 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run Lab: lab3) Tj
+T*
+(Lab: lab3) Tj
+T*
+(Job ID: job-1779275950032-31) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 5.296) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action run-) Tj
+T*
+(lab -Lab lab3 -Lab3LoginName lab_user -Lab3LoginPassword *** -Lab3RoleName lab_reader) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-lab",?  "lab": "lab3",?  "parameters": {?    "loginName": "lab_user",?    "loginPassword": "*) Tj
+T*
+(**",?    "roleName": "lab_reader"?  }?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([14:19:10] [ERR]  Container sql1 Running ) Tj
+T*
+([14:19:10] [ERR]  Container mailhog Running ) Tj
+T*
+([14:19:10] [ERR]  Container sql3 Running ) Tj
+T*
+([14:19:10] [ERR]  Container sql2 Running ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([14:19:10] [OUT] [14:19:10] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([14:19:10] [ERR]  Container sql1 Running ) Tj
+T*
+([14:19:10] [ERR]  Container mailhog Running ) Tj
+T*
+([14:19:10] [ERR]  Container sql3 Running ) Tj
+T*
+([14:19:10] [ERR]  Container sql2 Running ) Tj
+T*
+([14:19:10] [OUT] [14:19:10] [INFO] SQL ready: sql1) Tj
+T*
+([14:19:11] [OUT] [14:19:11] [INFO] SQL ready: sql2) Tj
+T*
+([14:19:11] [OUT] [14:19:11] [INFO] SQL ready: sql3) Tj
+T*
+([14:19:11] [OUT] [14:19:11] [STEP] ???????? lab3/SQLQuery4.sql) Tj
+T*
+([14:19:11] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:19:11] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:19:11] [OUT] name                                                                                         ) Tj
+T*
+(                            type_desc                                                   ) Tj
+T*
+([14:19:11] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ------------------------------------------------------------) Tj
+T*
+([14:19:11] [OUT] dbo                                                                                          ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] guest                                                                                        ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] INFORMATION_SCHEMA                                                                           ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] sys                                                                                          ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] Dev1                                                                                         ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] Dev2                                                                                         ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] Dev3                                                                                         ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] Dev4                                                                                         ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] Dev5                                                                                         ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] QA1                                                                                          ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] QA2                                                                                          ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] AppService                                                                                   ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] MaintService                                                                                 ) Tj
+T*
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] BackupUser                                                                                   ) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5140 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(                            SQL_USER                                                    ) Tj
+T*
+([14:19:11] [OUT] \(14 rows affected\)) Tj
+T*
+([14:19:11] [OUT] [14:19:11] [INFO] ??????: SQLQuery4.sql) Tj
+T*
+([14:19:11] [OUT] [14:19:11] [STEP] ???????? lab3/SQLQuery3.sql) Tj
+T*
+([14:19:12] [OUT] author_id   user_id     first_name                                                           ) Tj
+T*
+(                                last_name                                                                     ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]       created_at                            ) Tj
+T*
+([14:19:12] [OUT] ----------- ----------- ---------------------------------------------------------------------) Tj
+T*
+(------------------------------- ------------------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([14:19:12] [OUT] ----- --------------------------------------) Tj
+T*
+([14:19:12] [OUT]           1           3 Maria                                                                ) Tj
+T*
+(                                Ivanova                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0866667) Tj
+T*
+([14:19:12] [OUT]           2           4 Alex                                                                 ) Tj
+T*
+(                                Petrov                                                                        ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0866667) Tj
+T*
+([14:19:12] [OUT]           3           8 Victor                                                               ) Tj
+T*
+(                                Lee                                                                           ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0866667) Tj
+T*
+([14:19:12] [OUT]           4        NULL Fyodor                                                               ) Tj
+T*
+(                                Dostoevsky                                                                    ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0900000) Tj
+T*
+([14:19:12] [OUT]           5        NULL Leo                                                                  ) Tj
+T*
+(                                Tolstoy                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0900000) Tj
+T*
+([14:19:12] [OUT]           6        NULL Jane                                                                 ) Tj
+T*
+(                                Austen                                                                        ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0900000) Tj
+T*
+([14:19:12] [OUT]           7        NULL Charles                                                              ) Tj
+T*
+(                                Dickens                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0900000) Tj
+T*
+([14:19:12] [OUT]           8        NULL Alexander                                                            ) Tj
+T*
+(                                Pushkin                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0900000) Tj
+T*
+([14:19:12] [OUT]           9        NULL Erich Maria                                                          ) Tj
+T*
+(                                Remarque                                                                      ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0900000) Tj
+T*
+([14:19:12] [OUT]          10        NULL Franz                                                                ) Tj
+T*
+(                                Kafka                                                                         ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                  2026-05-20 10:54:59.0900000) Tj
+T*
+([14:19:12] [OUT] \(10 rows affected\)) Tj
+T*
+([14:19:12] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:19:12] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:19:12] [OUT] event_time                             action_id succeeded server_principal_name             ) Tj
+T*
+(                                                                                       database_name          ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:12] [OUT]                                                                                  object_name ) Tj
+T*
+(                                                                                                             s) Tj
+T*
+(tatement         ) Tj
+T*
+([14:19:12] [OUT]                                                                                              ) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5026 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(         ) Tj
+T*
+([14:19:12] [OUT] -------------------------------------- --------- --------- ----------------------------------) Tj
+T*
+(-------------------------------------------------------------------------------------- -----------------------) Tj
+T*
+(-----------------) Tj
+T*
+([14:19:12] [OUT] -------------------------------------------------------------------------------- ------------) Tj
+T*
+(------------------------------------------------------------------------------------------------------------ -) Tj
+T*
+(-----------------) Tj
+T*
+([14:19:12] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(---------) Tj
+T*
+([14:19:12] [OUT] \(0 rows affected\)) Tj
+T*
+([14:19:12] [OUT] [14:19:12] [INFO] ??????: SQLQuery3.sql) Tj
+T*
+([14:19:12] [OUT] [14:19:12] [STEP] ???????? lab3/SQLQuery5.sql) Tj
+T*
+([14:19:13] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:19:13] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:19:13] [OUT] Warning: The certificate used for encrypting the database encryption key has not been backed ) Tj
+T*
+(up. You should immediately back up the certificate and the private key associated with the certificate. If the) Tj
+T*
+( certificate ever) Tj
+T*
+([14:19:13] [OUT]  becomes unavailable or if you must restore or attach the database on another server, you mus) Tj
+T*
+(t have backups of both the certificate and the private key or you will not be able to open the database.) Tj
+T*
+([14:19:13] [OUT] DatabaseName                                                                                 ) Tj
+T*
+(                            encryption_state percent_complete key_algorithm                                   ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:13] [OUT]                                                         key_length ) Tj
+T*
+([14:19:13] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ---------------- ---------------- ------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([14:19:13] [OUT] ------------------------------------------------------- -----------) Tj
+T*
+([14:19:13] [OUT] tempdb                                                                                       ) Tj
+T*
+(                                           3              0.0 AES                                             ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:13] [OUT]                                                                 256) Tj
+T*
+([14:19:13] [OUT] bookstore                                                                                    ) Tj
+T*
+(                                           2              0.0 AES                                             ) Tj
+T*
+(                 ) Tj
+T*
+([14:19:13] [OUT]                                                                 256) Tj
+T*
+([14:19:13] [OUT] \(2 rows affected\)) Tj
+T*
+([14:19:13] [OUT] [14:19:13] [INFO] ??????: SQLQuery5.sql) Tj
+T*
+([14:19:13] [OUT] [14:19:13] [STEP] ???????? lab3/SQLQuery6.sql) Tj
+T*
+([14:19:15] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:19:15] [OUT] 16 percent processed.) Tj
+T*
+([14:19:15] [OUT] 33 percent processed.) Tj
+T*
+([14:19:15] [OUT] 50 percent processed.) Tj
+T*
+([14:19:15] [OUT] 67 percent processed.) Tj
+T*
+([14:19:15] [OUT] 83 percent processed.) Tj
+T*
+([14:19:15] [OUT] 92 percent processed.) Tj
+T*
+([14:19:15] [OUT] 100 percent processed.) Tj
+T*
+([14:19:15] [OUT] Processed 768 pages for database 'bookstore', file 'bookstore' on file 1.) Tj
+T*
+([14:19:15] [OUT] Processed 2136 pages for database 'bookstore', file 'ProjectDB_Data2_File1' on file 1.) Tj
+T*
+([14:19:15] [OUT] Processed 2096 pages for database 'bookstore', file 'ProjectDB_Data2_File2' on file 1.) Tj
+T*
+([14:19:15] [OUT] Processed 19 pages for database 'bookstore', file 'bookstore_log' on file 1.) Tj
+T*
+([14:19:15] [OUT] BACKUP DATABASE successfully processed 5019 pages in 1.196 seconds \(32.781 MB/sec\).) Tj
+T*
+([14:19:15] [OUT] [14:19:15] [INFO] ??????: SQLQuery6.sql) Tj
+T*
+([14:19:15] [OUT] [14:19:15] [STEP] ???????? lab3/SQLQuery_secondser.sql) Tj
+T*
+([14:19:15] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:19:15] [OUT] KeyName                                                                                      ) Tj
+T*
+(                            create_date             algorithm_desc                                            ) Tj
+T*
+(   key_length ) Tj
+T*
+([14:19:15] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ----------------------- ----------------------------------------------------------) Tj
+T*
+(-- -----------) Tj
+T*
+([14:19:15] [OUT] ##MS_DatabaseMasterKey##                                                                     ) Tj
+T*
+(                            2026-05-19 17:29:36.217 AES_256                                                   ) Tj
+T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 406 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(           256) Tj
+T*
+([14:19:15] [OUT] \(1 rows affected\)) Tj
+T*
+([14:19:15] [OUT] Msg 15578, Level 16, State 1, Server 32850165_SK_B, Line 2) Tj
+T*
+([14:19:15] [OUT] There is already a master key in the database. Please drop it before performing this statemen) Tj
+T*
+(t.) Tj
+T*
+([14:19:15] [OUT] [14:19:15] [ERROR] sqlcmd ?????????? ? ??????? ? ?????????? 'sql2'.) Tj
+T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000005168 00000 n 
+0000000202 00000 n 
+0000010485 00000 n 
+0000005294 00000 n 
+0000015688 00000 n 
+0000010611 00000 n 
+0000016271 00000 n 
+0000015814 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+16399
+%%EOF

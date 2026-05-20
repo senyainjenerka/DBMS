@@ -1,0 +1,102 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 1735 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run Lab: lab3) Tj
+T*
+(Lab: lab3) Tj
+T*
+(Job ID: job-1779276064959-32) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 1.72) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action run-) Tj
+T*
+(lab -Lab lab3 -Lab3LoginName lab_user -Lab3LoginPassword *** -Lab3RoleName lab_reader) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-lab",?  "lab": "lab3",?  "parameters": {?    "loginName": "lab_user",?    "loginPassword": "*) Tj
+T*
+(**",?    "roleName": "lab_reader"?  }?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([14:21:05] [ERR]  Container mailhog Running ) Tj
+T*
+([14:21:05] [ERR]  Container sql3 Running ) Tj
+T*
+([14:21:05] [ERR]  Container sql1 Running ) Tj
+T*
+([14:21:05] [ERR]  Container sql2 Running ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([14:21:05] [OUT] [14:21:05] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([14:21:05] [ERR]  Container mailhog Running ) Tj
+T*
+([14:21:05] [ERR]  Container sql3 Running ) Tj
+T*
+([14:21:05] [ERR]  Container sql1 Running ) Tj
+T*
+([14:21:05] [ERR]  Container sql2 Running ) Tj
+T*
+([14:21:05] [OUT] [14:21:05] [INFO] SQL ready: sql1) Tj
+T*
+([14:21:06] [OUT] [14:21:06] [INFO] SQL ready: sql2) Tj
+T*
+([14:21:06] [OUT] [14:21:06] [INFO] SQL ready: sql3) Tj
+T*
+([14:21:06] [OUT] [14:21:06] [STEP] ???????? lab3/SQLQuery4.sql) Tj
+T*
+([14:21:06] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:21:06] [OUT] Msg 15025, Level 16, State 1, Server 32850165_SK_A, Line 3) Tj
+T*
+([14:21:06] [OUT] The server principal 'Dev1' already exists.) Tj
+T*
+([14:21:06] [OUT] [14:21:06] [ERROR] sqlcmd ?????????? ? ??????? ? ?????????? 'sql1'.) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000001969 00000 n 
+0000000183 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2095
+%%EOF

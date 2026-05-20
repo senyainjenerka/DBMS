@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 1112 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run SQL: ???????/??????? ???? 5/03_mirroringser_sql3_witness.sql) Tj
+T*
+(Lab: ???????) Tj
+T*
+(Job ID: job-1779267129558-2) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 0.086) Tj
+T*
+(Command: docker exec -i sql3 /opt/mssql-tools18/bin/sqlcmd -C -S localhost,1433 -U sa -P *** -d master -f 6500) Tj
+T*
+(1 -b -r1) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-script-sql",?  "relativePath": "???????/??????? ???? 5/03_mirroringser_sql3_witness.sql",?  ") Tj
+T*
+(connection": {?    "server": "localhost",?    "port": 1433,?    "connectionMode": "container",?    "container") Tj
+T*
+(: "sql3",?    "database": "master",?    "login": "sa"?  },?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([11:52:09] [ERR] Error response from daemon: container 34f8d2e991f202c30b8d799c7f54b4b4d54621c586ea5e8d6d15faf) Tj
+T*
+(1c826ec05 is not running) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([11:52:09] [ERR] Error response from daemon: container 34f8d2e991f202c30b8d799c7f54b4b4d54621c586ea5e8d6d15faf) Tj
+T*
+(1c826ec05 is not running) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000001346 00000 n 
+0000000183 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1472
+%%EOF

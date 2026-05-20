@@ -1,0 +1,706 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 5 /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 3748 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run Lab: lab1) Tj
+T*
+(Lab: lab1) Tj
+T*
+(Job ID: job-1779212049440-1) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 4.819) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action run-) Tj
+T*
+(lab -Lab lab1) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-lab",?  "lab": "lab1",?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([20:34:10] [ERR]  Container mailhog Running ) Tj
+T*
+([20:34:10] [ERR]  Container sql2 Running ) Tj
+T*
+([20:34:10] [ERR]  Container sql1 Running ) Tj
+T*
+([20:34:10] [ERR]  Container sql3 Running ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([20:34:10] [OUT] [20:34:09] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([20:34:10] [ERR]  Container mailhog Running ) Tj
+T*
+([20:34:10] [ERR]  Container sql2 Running ) Tj
+T*
+([20:34:10] [ERR]  Container sql1 Running ) Tj
+T*
+([20:34:10] [ERR]  Container sql3 Running ) Tj
+T*
+([20:34:10] [OUT] [20:34:10] [INFO] SQL ready: sql1) Tj
+T*
+([20:34:10] [OUT] [20:34:10] [INFO] SQL ready: sql2) Tj
+T*
+([20:34:10] [OUT] [20:34:10] [INFO] SQL ready: sql3) Tj
+T*
+([20:34:11] [OUT] [20:34:11] [STEP] ???????? lab1/SQLFile1.sql) Tj
+T*
+([20:34:11] [OUT] current_server_name                                                                          ) Tj
+T*
+(                            expected_alias) Tj
+T*
+([20:34:11] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- --------------) Tj
+T*
+([20:34:11] [OUT] d50b0c3f3ee9                                                                                 ) Tj
+T*
+(                            32850165_SK_A ) Tj
+T*
+([20:34:11] [OUT] \(1 rows affected\)) Tj
+T*
+([20:34:11] [OUT] sql_server_version                                                                           ) Tj
+T*
+(                           ) Tj
+T*
+([20:34:11] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(---------------------------) Tj
+T*
+([20:34:11] [OUT] Microsoft SQL Server 2022 \(RTM-CU24\) \(KB5080999\) - 16.0.4245.2 \(X64\) ) Tj
+T*
+([20:34:11] [OUT] ?Feb 25 2026 15:01:38 ) Tj
+T*
+([20:34:11] [OUT] ?Copyright \(C\) 2022 Microso) Tj
+T*
+([20:34:11] [OUT] \(1 rows affected\)) Tj
+T*
+([20:34:11] [OUT] [20:34:11] [INFO] ??????: SQLFile1.sql) Tj
+T*
+([20:34:11] [OUT] [20:34:11] [STEP] ???????? lab1/SQLFile2.sql) Tj
+T*
+([20:34:11] [OUT] current_server_name                                                                          ) Tj
+T*
+(                            expected_alias) Tj
+T*
+([20:34:11] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- --------------) Tj
+T*
+([20:34:11] [OUT] 31cadcd4e060                                                                                 ) Tj
+T*
+(                            32850165_SK_B ) Tj
+T*
+([20:34:11] [OUT] \(1 rows affected\)) Tj
+T*
+([20:34:11] [OUT] sql_server_version                                                                           ) Tj
+T*
+(                           ) Tj
+T*
+([20:34:11] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(---------------------------) Tj
+T*
+([20:34:11] [OUT] Microsoft SQL Server 2022 \(RTM-CU24\) \(KB5080999\) - 16.0.4245.2 \(X64\) ) Tj
+T*
+([20:34:11] [OUT] ?Feb 25 2026 15:01:38 ) Tj
+T*
+([20:34:11] [OUT] ?Copyright \(C\) 2022 Microso) Tj
+T*
+([20:34:11] [OUT] \(1 rows affected\)) Tj
+T*
+([20:34:11] [OUT] [20:34:11] [INFO] ??????: SQLFile2.sql) Tj
+T*
+([20:34:11] [OUT] [20:34:11] [STEP] ???????? lab1/?????.sql) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5335 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([20:34:13] [OUT] Changed database context to 'master'.) Tj
+T*
+([20:34:13] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([20:34:13] [OUT] \(10 rows affected\)) Tj
+T*
+([20:34:13] [OUT] user_id     email                                                                            ) Tj
+T*
+(                                        password_hash                                                         ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   user_type            first_name                            ) Tj
+T*
+(                                                               last_name                                      ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                      created_at                             is_email_verified) Tj
+T*
+( email_verified_at                     ) Tj
+T*
+([20:34:13] [OUT] ----------- ---------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------- ----------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([20:34:13] [OUT] --------------------------------- -------------------- --------------------------------------) Tj
+T*
+(-------------------------------------------------------------- -----------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([20:34:13] [OUT] ------------------------------------ -------------------------------------- -----------------) Tj
+T*
+( --------------------------------------) Tj
+T*
+([20:34:13] [OUT]           1 john.doe@gmail.com                                                               ) Tj
+T*
+(                                        hashedpass123!                                                        ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   user                 John                                  ) Tj
+T*
+(                                                               Doe                                            ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 1) Tj
+T*
+(            2026-05-19 17:34:13.6966667) Tj
+T*
+([20:34:13] [OUT]           2 anna.smith@yahoo.com                                                             ) Tj
+T*
+(                                        secure456#                                                            ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   user                 Anna                                  ) Tj
+T*
+(                                                               Smith                                          ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 1) Tj
+T*
+(            2026-05-19 17:34:13.6966667) Tj
+T*
+([20:34:13] [OUT]           3 maria.writer@bk.ru                                                               ) Tj
+T*
+(                                        authorpass789                                                         ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   author               Maria                                 ) Tj
+T*
+(                                                               Ivanova                                        ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 1) Tj
+T*
+(            2026-05-19 17:34:13.6966667) Tj
+T*
+([20:34:13] [OUT]           4 alex.author@gmail.com                                                            ) Tj
+T*
+(                                        writer2025!                                                           ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   author               Alex                                  ) Tj
+T*
+(                                                               Petrov                                         ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 0) Tj
+T*
+(                                   NULL) Tj
+T*
+([20:34:13] [OUT]           5 moder@book.ru                                                                    ) Tj
+T*
+(                                        modpass321                                                            ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   moderator            Elena                                 ) Tj
+T*
+(                                                               Koval                                          ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 1) Tj
+T*
+(            2026-05-19 17:34:13.6966667) Tj
+T*
+([20:34:13] [OUT]           6 admin@bookstore.com                                                              ) Tj
+T*
+(                                        admin!2026                                                            ) Tj
+T*
+(                 ) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5286 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([20:34:13] [OUT]                                   admin                Admin                                 ) Tj
+T*
+(                                                               Super                                          ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 1) Tj
+T*
+(            2026-05-19 17:34:13.6966667) Tj
+T*
+([20:34:13] [OUT]           7 kate.reader@mail.ru                                                              ) Tj
+T*
+(                                        readerpass                                                            ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   user                 Kate                                  ) Tj
+T*
+(                                                               Brown                                          ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 0) Tj
+T*
+(                                   NULL) Tj
+T*
+([20:34:13] [OUT]           8 victor.writer@ya.ru                                                              ) Tj
+T*
+(                                        victorhash                                                            ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   author               Victor                                ) Tj
+T*
+(                                                               Lee                                            ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 1) Tj
+T*
+(            2026-05-19 17:34:13.6966667) Tj
+T*
+([20:34:13] [OUT]           9 sarah.moder@gmail.com                                                            ) Tj
+T*
+(                                        modhash999                                                            ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   moderator            Sarah                                 ) Tj
+T*
+(                                                               Connor                                         ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 1) Tj
+T*
+(            2026-05-19 17:34:13.6966667) Tj
+T*
+([20:34:13] [OUT]          10 bob.user@hotmail.com                                                             ) Tj
+T*
+(                                        bob123456                                                             ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                   user                 Bob                                   ) Tj
+T*
+(                                                               Johnson                                        ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                                 2026-05-19 17:34:13.6966667                 0) Tj
+T*
+(                                   NULL) Tj
+T*
+([20:34:13] [OUT] \(10 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(3 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(7 rows affected\)) Tj
+T*
+([20:34:13] [OUT] author_id   user_id     first_name                                                           ) Tj
+T*
+(                                last_name                                                                     ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]       created_at                            ) Tj
+T*
+([20:34:13] [OUT] ----------- ----------- ---------------------------------------------------------------------) Tj
+T*
+(------------------------------- ------------------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([20:34:13] [OUT] ----- --------------------------------------) Tj
+T*
+([20:34:13] [OUT]           1           3 Maria                                                                ) Tj
+T*
+(                                Ivanova                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7833333) Tj
+T*
+([20:34:13] [OUT]           2           4 Alex                                                                 ) Tj
+T*
+(                                Petrov                                                                        ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7833333) Tj
+T*
+([20:34:13] [OUT]           3           8 Victor                                                               ) Tj
+T*
+(                                Lee                                                                           ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7833333) Tj
+T*
+([20:34:13] [OUT]           4        NULL Fyodor                                                               ) Tj
+T*
+(                                Dostoevsky                                                                    ) Tj
+T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4706 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7866667) Tj
+T*
+([20:34:13] [OUT]           5        NULL Leo                                                                  ) Tj
+T*
+(                                Tolstoy                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7866667) Tj
+T*
+([20:34:13] [OUT]           6        NULL Jane                                                                 ) Tj
+T*
+(                                Austen                                                                        ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7866667) Tj
+T*
+([20:34:13] [OUT]           7        NULL Charles                                                              ) Tj
+T*
+(                                Dickens                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7866667) Tj
+T*
+([20:34:13] [OUT]           8        NULL Alexander                                                            ) Tj
+T*
+(                                Pushkin                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7866667) Tj
+T*
+([20:34:13] [OUT]           9        NULL Erich Maria                                                          ) Tj
+T*
+(                                Remarque                                                                      ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7866667) Tj
+T*
+([20:34:13] [OUT]          10        NULL Franz                                                                ) Tj
+T*
+(                                Kafka                                                                         ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                  2026-05-19 17:34:13.7866667) Tj
+T*
+([20:34:13] [OUT] \(10 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(10 rows affected\)) Tj
+T*
+([20:34:13] [OUT] genre_id    genre_name                                                                       ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT] ----------- ---------------------------------------------------------------------------------) Tj
+T*
+(-------------------) Tj
+T*
+([20:34:13] [OUT]           1 Fantasy                                                                          ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]           2 Detective                                                                        ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]           3 Romance                                                                          ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]           4 Science Fiction                                                                  ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]           5 High Fantasy                                                                     ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]           6 Classic                                                                          ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]           7 Poetry                                                                           ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]           8 Biography                                                                        ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]           9 Psychology                                                                       ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT]          10 Business                                                                         ) Tj
+T*
+(                   ) Tj
+T*
+([20:34:13] [OUT] \(10 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(0 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(0 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(10 rows affected\)) Tj
+T*
+([20:34:13] [OUT] book_id     title                                                                            ) Tj
+T*
+(                                        author_id  ) Tj
+T*
+([20:34:13] [OUT] ----------- ---------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------- -----------) Tj
+T*
+([20:34:13] [OUT]           1 Shadows of the Forgotten Kingdom                                                 ) Tj
+T*
+(                                                  1) Tj
+T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4597 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([20:34:13] [OUT]           2 Crime and Punishment                                                             ) Tj
+T*
+(                                                  4) Tj
+T*
+([20:34:13] [OUT]           3 War and Peace                                                                    ) Tj
+T*
+(                                                  5) Tj
+T*
+([20:34:13] [OUT]           4 Pride and Prejudice                                                              ) Tj
+T*
+(                                                  6) Tj
+T*
+([20:34:13] [OUT]           5 Great Expectations                                                               ) Tj
+T*
+(                                                  7) Tj
+T*
+([20:34:13] [OUT]           6 Eugene Onegin                                                                    ) Tj
+T*
+(                                                  8) Tj
+T*
+([20:34:13] [OUT]           7 All Quiet on the Western Front                                                   ) Tj
+T*
+(                                                  9) Tj
+T*
+([20:34:13] [OUT]           8 The Trial                                                                        ) Tj
+T*
+(                                                 10) Tj
+T*
+([20:34:13] [OUT]           9 The Idiot                                                                        ) Tj
+T*
+(                                                  4) Tj
+T*
+([20:34:13] [OUT]          10 Anna Karenina                                                                    ) Tj
+T*
+(                                                  5) Tj
+T*
+([20:34:13] [OUT] \(10 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(0 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(19 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(2 rows affected\)) Tj
+T*
+([20:34:13] [OUT] publisher_id publisher_name                                                                  ) Tj
+T*
+(                                         description                                                          ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                    website                                                   ) Tj
+T*
+(                                                               owner_id    is_active created_at               ) Tj
+T*
+(             ) Tj
+T*
+([20:34:13] [OUT] ------------ --------------------------------------------------------------------------------) Tj
+T*
+(---------------------------------------- ---------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([20:34:13] [OUT] ---------------------------------- ----------------------------------------------------------) Tj
+T*
+(-------------------------------------------------------------- ----------- --------- -------------------------) Tj
+T*
+(-------------) Tj
+T*
+([20:34:13] [OUT]            1 Star World                                                                      ) Tj
+T*
+(                                         Publisher of science fiction and fantasy books                       ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                    https://starworld.com                                     ) Tj
+T*
+(                                                                         6         1            2026-05-19 17:) Tj
+T*
+(34:13.8333333) Tj
+T*
+([20:34:13] [OUT]            2 TechBooks Press                                                                 ) Tj
+T*
+(                                         Books on IT, business and self-development                           ) Tj
+T*
+(                 ) Tj
+T*
+([20:34:13] [OUT]                                    https://techbooks.press                                   ) Tj
+T*
+(                                                                         5         1            2026-05-19 17:) Tj
+T*
+(34:13.8333333) Tj
+T*
+([20:34:13] [OUT] \(2 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(4 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(3 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(8 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(7 rows affected\)) Tj
+T*
+([20:34:13] [OUT] \(3 rows affected\)) Tj
+T*
+([20:34:13] [OUT] [20:34:13] [INFO] ??????: ?????.sql) Tj
+T*
+([20:34:13] [OUT] [20:34:13] [STEP] ???????? lab1/???? ?????.sql) Tj
+T*
+([20:34:14] [OUT] Msg 15028, Level 16, State 1, Server 31cadcd4e060, Procedure sp_addlinkedserver, Line 102) Tj
+T*
+([20:34:14] [OUT] The server 'REMOTE_NODE' already exists.) Tj
+T*
+([20:34:14] [OUT] [20:34:14] [ERROR] sqlcmd ?????????? ? ??????? ? ?????????? 'sql2'.) Tj
+T*
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000004008 00000 n 
+0000000209 00000 n 
+0000009520 00000 n 
+0000004134 00000 n 
+0000014983 00000 n 
+0000009646 00000 n 
+0000019867 00000 n 
+0000015109 00000 n 
+0000024644 00000 n 
+0000019995 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+24772
+%%EOF

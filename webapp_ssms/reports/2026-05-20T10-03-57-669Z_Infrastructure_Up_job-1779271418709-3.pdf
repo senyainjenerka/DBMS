@@ -1,0 +1,142 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 2539 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Infrastructure Up) Tj
+T*
+(Lab: n/a) Tj
+T*
+(Job ID: job-1779271418709-3) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 11.195) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action up) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "up"?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([13:03:48] [ERR]  Network 2_mirror_net Creating ) Tj
+T*
+([13:03:48] [ERR]  Network 2_mirror_net Created ) Tj
+T*
+([13:03:48] [ERR]  Container mailhog Creating ) Tj
+T*
+([13:03:48] [ERR]  Container sql2 Creating ) Tj
+T*
+([13:03:48] [ERR]  Container sql1 Creating ) Tj
+T*
+([13:03:48] [ERR]  Container sql3 Creating ) Tj
+T*
+([13:03:48] [ERR]  Container sql1 Created ) Tj
+T*
+([13:03:48] [ERR]  Container mailhog Created ) Tj
+T*
+([13:03:48] [ERR]  Container sql2 Created ) Tj
+T*
+([13:03:48] [ERR]  Container sql3 Created ) Tj
+T*
+([13:03:48] [ERR]  Container mailhog Starting ) Tj
+T*
+([13:03:48] [ERR]  Container sql1 Starting ) Tj
+T*
+([13:03:48] [ERR]  Container sql2 Starting ) Tj
+T*
+([13:03:48] [ERR]  Container sql3 Starting ) Tj
+T*
+([13:03:49] [ERR]  Container mailhog Started ) Tj
+T*
+([13:03:49] [ERR]  Container sql3 Started ) Tj
+T*
+([13:03:49] [ERR]  Container sql2 Started ) Tj
+T*
+([13:03:49] [ERR]  Container sql1 Started ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([13:03:48] [OUT] [13:03:48] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([13:03:48] [ERR]  Network 2_mirror_net Creating ) Tj
+T*
+([13:03:48] [ERR]  Network 2_mirror_net Created ) Tj
+T*
+([13:03:48] [ERR]  Container mailhog Creating ) Tj
+T*
+([13:03:48] [ERR]  Container sql2 Creating ) Tj
+T*
+([13:03:48] [ERR]  Container sql1 Creating ) Tj
+T*
+([13:03:48] [ERR]  Container sql3 Creating ) Tj
+T*
+([13:03:48] [ERR]  Container sql1 Created ) Tj
+T*
+([13:03:48] [ERR]  Container mailhog Created ) Tj
+T*
+([13:03:48] [ERR]  Container sql2 Created ) Tj
+T*
+([13:03:48] [ERR]  Container sql3 Created ) Tj
+T*
+([13:03:48] [ERR]  Container mailhog Starting ) Tj
+T*
+([13:03:48] [ERR]  Container sql1 Starting ) Tj
+T*
+([13:03:48] [ERR]  Container sql2 Starting ) Tj
+T*
+([13:03:48] [ERR]  Container sql3 Starting ) Tj
+T*
+([13:03:49] [ERR]  Container mailhog Started ) Tj
+T*
+([13:03:49] [ERR]  Container sql3 Started ) Tj
+T*
+([13:03:49] [ERR]  Container sql2 Started ) Tj
+T*
+([13:03:49] [ERR]  Container sql1 Started ) Tj
+T*
+([13:03:57] [OUT] [13:03:57] [ERROR] Sqlcmd: Error: Microsoft ODBC Driver 18 for SQL Server : Login timeout exp) Tj
+T*
+(ired.) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000002773 00000 n 
+0000000183 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2899
+%%EOF

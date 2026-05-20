@@ -1,0 +1,356 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [4 0 R 6 0 R 8 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 3384 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run Lab: lab2) Tj
+T*
+(Lab: lab2) Tj
+T*
+(Job ID: job-1779275884696-30) Tj
+T*
+(Status: success) Tj
+T*
+(Exit Code: 0) Tj
+T*
+(Duration Seconds: 7.104) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action run-) Tj
+T*
+(lab -Lab lab2) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-lab",?  "lab": "lab2",?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([14:18:05] [ERR]  Container sql1 Running ) Tj
+T*
+([14:18:05] [ERR]  Container sql3 Running ) Tj
+T*
+([14:18:05] [ERR]  Container sql2 Running ) Tj
+T*
+([14:18:05] [ERR]  Container mailhog Running ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([14:18:05] [OUT] [14:18:05] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([14:18:05] [ERR]  Container sql1 Running ) Tj
+T*
+([14:18:05] [ERR]  Container sql3 Running ) Tj
+T*
+([14:18:05] [ERR]  Container sql2 Running ) Tj
+T*
+([14:18:05] [ERR]  Container mailhog Running ) Tj
+T*
+([14:18:05] [OUT] [14:18:05] [INFO] SQL ready: sql1) Tj
+T*
+([14:18:05] [OUT] [14:18:05] [INFO] SQL ready: sql2) Tj
+T*
+([14:18:05] [OUT] [14:18:05] [INFO] SQL ready: sql3) Tj
+T*
+([14:18:06] [OUT] [14:18:06] [WARN] ProjectDB_Lab2 state is 'ONLINE'. ForceRecreate=true: ???????? ?????? ?????) Tj
+T*
+(????????? baseline ??? lab2...) Tj
+T*
+([14:18:07] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:18:07] [OUT] [14:18:07] [WARN] ?????? ????????????? ????? ProjectDB_Lab2 ?? data/adddata...) Tj
+T*
+([14:18:07] [OUT] [14:18:07] [STEP] ???????? lab2/SQLQuery1.sql) Tj
+T*
+([14:18:10] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:18:10] [OUT] 5 percent processed.) Tj
+T*
+([14:18:10] [OUT] 10 percent processed.) Tj
+T*
+([14:18:10] [OUT] 15 percent processed.) Tj
+T*
+([14:18:10] [OUT] 20 percent processed.) Tj
+T*
+([14:18:10] [OUT] 25 percent processed.) Tj
+T*
+([14:18:10] [OUT] 30 percent processed.) Tj
+T*
+([14:18:10] [OUT] 35 percent processed.) Tj
+T*
+([14:18:10] [OUT] 40 percent processed.) Tj
+T*
+([14:18:10] [OUT] 45 percent processed.) Tj
+T*
+([14:18:10] [OUT] 50 percent processed.) Tj
+T*
+([14:18:10] [OUT] 55 percent processed.) Tj
+T*
+([14:18:10] [OUT] 60 percent processed.) Tj
+T*
+([14:18:10] [OUT] 65 percent processed.) Tj
+T*
+([14:18:10] [OUT] 70 percent processed.) Tj
+T*
+([14:18:10] [OUT] 75 percent processed.) Tj
+T*
+([14:18:10] [OUT] 80 percent processed.) Tj
+T*
+([14:18:10] [OUT] 85 percent processed.) Tj
+T*
+([14:18:10] [OUT] 90 percent processed.) Tj
+T*
+([14:18:10] [OUT] 95 percent processed.) Tj
+T*
+([14:18:10] [OUT] 100 percent processed.) Tj
+T*
+([14:18:10] [OUT] Processed 880 pages for database 'ProjectDB_Lab2', file 'bookstore' on file 1.) Tj
+T*
+([14:18:10] [OUT] Processed 2 pages for database 'ProjectDB_Lab2', file 'bookstore_log' on file 1.) Tj
+T*
+([14:18:10] [OUT] RESTORE DATABASE successfully processed 882 pages in 0.111 seconds \(62.042 MB/sec\).) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [INFO] ??????: SQLQuery1.sql) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [STEP] ???????? lab2/SQLQuery3.sql) Tj
+T*
+([14:18:10] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:18:10] [OUT] The file "tempdev" has been modified in the system catalog. The new path will be used the nex) Tj
+T*
+(t time the database is started.) Tj
+T*
+([14:18:10] [OUT] The file "templog" has been modified in the system catalog. The new path will be used the nex) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5060 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(t time the database is started.) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [INFO] ??????: SQLQuery3.sql) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [STEP] ???????? lab2/SQLQuery5.sql) Tj
+T*
+([14:18:10] [OUT] Changed database context to 'ProjectDB_Lab2'.) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [INFO] ??????: SQLQuery5.sql) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [STEP] ???????? lab2/SQLQuery6.sql) Tj
+T*
+([14:18:10] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:18:10] [OUT] FG_DATA2 ??? ??????????, ??????????) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [INFO] ??????: SQLQuery6.sql) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [STEP] ???????? lab2/SQLQuery7.sql) Tj
+T*
+([14:18:10] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:18:10] [OUT] ???? ProjectDB_Data2_File1 ??? ??????????, ??????????) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [INFO] ??????: SQLQuery7.sql) Tj
+T*
+([14:18:10] [OUT] [14:18:10] [STEP] ???????? lab2/SQLQuery7.1.sql) Tj
+T*
+([14:18:11] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:18:11] [OUT] ???? ProjectDB_Data2_File2 ??? ??????????, ??????????) Tj
+T*
+([14:18:11] [OUT] [14:18:11] [INFO] ??????: SQLQuery7.1.sql) Tj
+T*
+([14:18:11] [OUT] [14:18:11] [STEP] ???????? lab2/SQLQuery8.sql) Tj
+T*
+([14:18:11] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:18:11] [OUT] ?????? PK_authors_author_id ??????) Tj
+T*
+([14:18:11] [OUT] FK_books_authors ????????????) Tj
+T*
+([14:18:11] [OUT] index_name                                                                                   ) Tj
+T*
+(                            index_description                                                                 ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                       index_keys                                                             ) Tj
+T*
+(                                                 ) Tj
+T*
+([14:18:11] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ----------------------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([14:18:11] [OUT] --------------------- -----------------------------------------------------------------------) Tj
+T*
+(-------------------------------------------------) Tj
+T*
+([14:18:11] [OUT] idx_authors_user_id                                                                          ) Tj
+T*
+(                            nonclustered located on PRIMARY                                                   ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                       user_id                                                                ) Tj
+T*
+(                                                 ) Tj
+T*
+([14:18:11] [OUT] PK_authors_author_id                                                                         ) Tj
+T*
+(                            clustered, unique located on FG_DATA2                                             ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                       author_id                                                              ) Tj
+T*
+(                                                 ) Tj
+T*
+([14:18:11] [OUT] UIX_authors_user_id_notnull                                                                  ) Tj
+T*
+(                            nonclustered, unique located on PRIMARY                                           ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                       user_id                                                                ) Tj
+T*
+(                                                 ) Tj
+T*
+([14:18:11] [OUT] [14:18:11] [INFO] ??????: SQLQuery8.sql) Tj
+T*
+([14:18:11] [OUT] [14:18:11] [STEP] ???????? lab2/SQLQuery9.sql) Tj
+T*
+([14:18:11] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:18:11] [OUT] ???????                                                                                      ) Tj
+T*
+(                            ??????                                                                            ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                       ???????? ??????                                                        ) Tj
+T*
+(                                                  ??? ?????                                                   ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                                             ???? ? ?????                                     ) Tj
+T*
+(                                                                       ) Tj
+T*
+([14:18:11] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ----------------------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([14:18:11] [OUT] --------------------- -----------------------------------------------------------------------) Tj
+T*
+(------------------------------------------------- ------------------------------------------------------------) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1820 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(-----------------) Tj
+T*
+([14:18:11] [OUT] ------------------------------------------- -------------------------------------------------) Tj
+T*
+(-----------------------------------------------------------------------) Tj
+T*
+([14:18:11] [OUT] authors                                                                                      ) Tj
+T*
+(                            PK_authors_author_id                                                              ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                       FG_DATA2                                                               ) Tj
+T*
+(                                                  ProjectDB_Data2_File1                                       ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                                             /var/opt/mssql/adddata/ProjectDB_Data2_File1.ndf ) Tj
+T*
+(                                                                       ) Tj
+T*
+([14:18:11] [OUT] authors                                                                                      ) Tj
+T*
+(                            PK_authors_author_id                                                              ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                       FG_DATA2                                                               ) Tj
+T*
+(                                                  ProjectDB_Data2_File2                                       ) Tj
+T*
+(                 ) Tj
+T*
+([14:18:11] [OUT]                                             /var/opt/mssql/adddata/ProjectDB_Data2_File2.ndf ) Tj
+T*
+(                                                                       ) Tj
+T*
+([14:18:11] [OUT] \(2 rows affected\)) Tj
+T*
+([14:18:11] [OUT] [14:18:11] [INFO] ??????: SQLQuery9.sql) Tj
+T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000003630 00000 n 
+0000000195 00000 n 
+0000008867 00000 n 
+0000003756 00000 n 
+0000010864 00000 n 
+0000008993 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+10990
+%%EOF

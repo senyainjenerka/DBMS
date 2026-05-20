@@ -1,0 +1,138 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 2411 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Infrastructure Down) Tj
+T*
+(Lab: n/a) Tj
+T*
+(Job ID: job-1779271411236-2) Tj
+T*
+(Status: success) Tj
+T*
+(Exit Code: 0) Tj
+T*
+(Duration Seconds: 5.642) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action down) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "down"?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([13:03:43] [ERR]  Container sql2 Stopping ) Tj
+T*
+([13:03:43] [ERR]  Container mailhog Stopping ) Tj
+T*
+([13:03:43] [ERR]  Container sql1 Stopping ) Tj
+T*
+([13:03:43] [ERR]  Container sql3 Stopping ) Tj
+T*
+([13:03:44] [ERR]  Container mailhog Stopped ) Tj
+T*
+([13:03:44] [ERR]  Container mailhog Removing ) Tj
+T*
+([13:03:45] [ERR]  Container mailhog Removed ) Tj
+T*
+([13:03:45] [ERR]  Container sql3 Stopped ) Tj
+T*
+([13:03:45] [ERR]  Container sql3 Removing ) Tj
+T*
+([13:03:45] [ERR]  Container sql3 Removed ) Tj
+T*
+([13:03:45] [ERR]  Container sql1 Stopped ) Tj
+T*
+([13:03:45] [ERR]  Container sql1 Removing ) Tj
+T*
+([13:03:45] [ERR]  Container sql1 Removed ) Tj
+T*
+([13:03:46] [ERR]  Container sql2 Stopped ) Tj
+T*
+([13:03:46] [ERR]  Container sql2 Removing ) Tj
+T*
+([13:03:46] [ERR]  Container sql2 Removed ) Tj
+T*
+([13:03:46] [ERR]  Network 2_mirror_net Removing ) Tj
+T*
+([13:03:46] [ERR]  Network 2_mirror_net Removed ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([13:03:43] [OUT] [13:03:43] [STEP] ??????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([13:03:43] [ERR]  Container sql2 Stopping ) Tj
+T*
+([13:03:43] [ERR]  Container mailhog Stopping ) Tj
+T*
+([13:03:43] [ERR]  Container sql1 Stopping ) Tj
+T*
+([13:03:43] [ERR]  Container sql3 Stopping ) Tj
+T*
+([13:03:44] [ERR]  Container mailhog Stopped ) Tj
+T*
+([13:03:44] [ERR]  Container mailhog Removing ) Tj
+T*
+([13:03:45] [ERR]  Container mailhog Removed ) Tj
+T*
+([13:03:45] [ERR]  Container sql3 Stopped ) Tj
+T*
+([13:03:45] [ERR]  Container sql3 Removing ) Tj
+T*
+([13:03:45] [ERR]  Container sql3 Removed ) Tj
+T*
+([13:03:45] [ERR]  Container sql1 Stopped ) Tj
+T*
+([13:03:45] [ERR]  Container sql1 Removing ) Tj
+T*
+([13:03:45] [ERR]  Container sql1 Removed ) Tj
+T*
+([13:03:46] [ERR]  Container sql2 Stopped ) Tj
+T*
+([13:03:46] [ERR]  Container sql2 Removing ) Tj
+T*
+([13:03:46] [ERR]  Container sql2 Removed ) Tj
+T*
+([13:03:46] [ERR]  Network 2_mirror_net Removing ) Tj
+T*
+([13:03:46] [ERR]  Network 2_mirror_net Removed ) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000002645 00000 n 
+0000000183 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2771
+%%EOF

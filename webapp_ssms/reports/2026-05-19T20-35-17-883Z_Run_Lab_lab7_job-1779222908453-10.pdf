@@ -1,0 +1,358 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [4 0 R 6 0 R 8 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 3796 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run Lab: lab7) Tj
+T*
+(Lab: lab7) Tj
+T*
+(Job ID: job-1779222908453-10) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 9.43) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action run-) Tj
+T*
+(lab -Lab lab7 -Lab7OperatorEmail senya8211@gmail.com) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-lab",?  "lab": "lab7",?  "parameters": {?    "deadlockEmail": "senya8211@gmail.com"?  }?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([23:35:09] [ERR]  Container mailhog Running ) Tj
+T*
+([23:35:09] [ERR]  Container sql2 Running ) Tj
+T*
+([23:35:09] [ERR]  Container sql1 Running ) Tj
+T*
+([23:35:09] [ERR]  Container sql3 Running ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([23:35:09] [OUT] [23:35:09] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([23:35:09] [ERR]  Container mailhog Running ) Tj
+T*
+([23:35:09] [ERR]  Container sql2 Running ) Tj
+T*
+([23:35:09] [ERR]  Container sql1 Running ) Tj
+T*
+([23:35:09] [ERR]  Container sql3 Running ) Tj
+T*
+([23:35:10] [OUT] [23:35:10] [INFO] SQL ready: sql1) Tj
+T*
+([23:35:10] [OUT] [23:35:10] [INFO] SQL ready: sql2) Tj
+T*
+([23:35:10] [OUT] [23:35:10] [INFO] SQL ready: sql3) Tj
+T*
+([23:35:10] [OUT] [23:35:10] [STEP] ???????? lab7/mailhogser1_1.sql) Tj
+T*
+([23:35:13] [OUT] Changed database context to 'master'.) Tj
+T*
+([23:35:13] [OUT] Configuration option 'show advanced options' changed from 0 to 1. Run the RECONFIGURE stateme) Tj
+T*
+(nt to install.) Tj
+T*
+([23:35:13] [OUT] Configuration option 'Database Mail XPs' changed from 0 to 1. Run the RECONFIGURE statement t) Tj
+T*
+(o install.) Tj
+T*
+([23:35:13] [OUT] Configuration option 'Agent XPs' changed from 1 to 1. Run the RECONFIGURE statement to instal) Tj
+T*
+(l.) Tj
+T*
+([23:35:13] [OUT] Changed database context to 'msdb'.) Tj
+T*
+([23:35:13] [OUT] \(1 rows affected\)) Tj
+T*
+([23:35:13] [OUT] Changed database context to 'msdb'.) Tj
+T*
+([23:35:13] [OUT] Job 'Deadlock_Watchdog_Monitor' started successfully.) Tj
+T*
+([23:35:13] [OUT] Changed database context to 'msdb'.) Tj
+T*
+([23:35:13] [OUT] step_id     step_name                                                                        ) Tj
+T*
+(                                        message                                                               ) Tj
+T*
+(                 ) Tj
+T*
+([23:35:13] [OUT]                                  ) Tj
+T*
+([23:35:13] [OUT] ----------- ---------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------- ----------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([23:35:13] [OUT] ---------------------------------) Tj
+T*
+([23:35:13] [OUT] \(0 rows affected\)) Tj
+T*
+([23:35:13] [OUT] servicename                                                                                  ) Tj
+T*
+(                            status_desc                                                                       ) Tj
+T*
+(                 ) Tj
+T*
+([23:35:13] [OUT]                      ) Tj
+T*
+([23:35:13] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ----------------------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([23:35:13] [OUT] ---------------------) Tj
+T*
+([23:35:13] [OUT] SQL Server Agent \(MSSQLSERVER\)                                                               ) Tj
+T*
+(                            Running                                                                           ) Tj
+T*
+(                 ) Tj
+T*
+([23:35:13] [OUT]                      ) Tj
+T*
+([23:35:13] [OUT] \(1 rows affected\)) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4588 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([23:35:13] [OUT] name                                                                                         ) Tj
+T*
+(                            run_date    run_time    run_status  message                                       ) Tj
+T*
+(                 ) Tj
+T*
+([23:35:13] [OUT]                                                          ) Tj
+T*
+([23:35:13] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ----------- ----------- ----------- ----------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([23:35:13] [OUT] ---------------------------------------------------------) Tj
+T*
+([23:35:13] [OUT] \(0 rows affected\)) Tj
+T*
+([23:35:13] [OUT] Changed database context to 'Lab7'.) Tj
+T*
+([23:35:13] [OUT] \(1 rows affected\)) Tj
+T*
+([23:35:13] [OUT] \(1 rows affected\)) Tj
+T*
+([23:35:13] [OUT] Mail \(Id: 1\) queued.) Tj
+T*
+([23:35:13] [OUT] log_id      event_type  log_date                description                                  ) Tj
+T*
+(                                                                            process_id  mailitem_id account_id) Tj
+T*
+(  last_mod_date  ) Tj
+T*
+([23:35:13] [OUT]          last_mod_user                                                                       ) Tj
+T*
+(                                    ) Tj
+T*
+([23:35:13] [OUT] ----------- ----------- ----------------------- ---------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------- ----------- ----------- ----------) Tj
+T*
+(- ---------------) Tj
+T*
+([23:35:13] [OUT] -------- ------------------------------------------------------------------------------------) Tj
+T*
+(------------------------------------) Tj
+T*
+([23:35:13] [OUT] \(0 rows affected\)) Tj
+T*
+([23:35:13] [OUT] mailitem_id recipients                                                                       ) Tj
+T*
+(                                        subject                                                               ) Tj
+T*
+(                 ) Tj
+T*
+([23:35:13] [OUT]                                   sent_status last_mod_date          ) Tj
+T*
+([23:35:13] [OUT] ----------- ---------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------- ----------------------------------------------------------------------) Tj
+T*
+(-----------------) Tj
+T*
+([23:35:13] [OUT] --------------------------------- ----------- -----------------------) Tj
+T*
+([23:35:13] [OUT]           1 student@local.test                                                               ) Tj
+T*
+(                                        ???? ??????? ??????????? SQL Server                                   ) Tj
+T*
+(                 ) Tj
+T*
+([23:35:13] [OUT]                                   unsent      2026-05-19 20:35:13.833) Tj
+T*
+([23:35:13] [OUT] \(1 rows affected\)) Tj
+T*
+([23:35:13] [OUT] Changed database context to 'msdb'.) Tj
+T*
+([23:35:13] [OUT] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([23:35:13] [OUT] [23:35:13] [INFO] ??????: mailhogser1_1.sql) Tj
+T*
+([23:35:13] [OUT] [23:35:13] [STEP] Lab7 deadlock simulation attempt 1/3 \(parallel sessions A/B\)) Tj
+T*
+([23:35:15] [OUT] [LAB7-A] Changed database context to 'Lab7'.) Tj
+T*
+([23:35:15] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:15] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:15] [OUT] [LAB7-A] -----------) Tj
+T*
+([23:35:15] [OUT] [LAB7-A]           0) Tj
+T*
+([23:35:15] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:15] [OUT] [LAB7-B] Changed database context to 'Lab7'.) Tj
+T*
+([23:35:15] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:15] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:15] [OUT] [LAB7-B] -----------) Tj
+T*
+([23:35:15] [OUT] [LAB7-B]           1) Tj
+T*
+([23:35:15] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:15] [OUT] [23:35:15] [WARN] Deadlock not detected in this attempt, retrying...) Tj
+T*
+([23:35:15] [OUT] [23:35:15] [STEP] Lab7 deadlock simulation attempt 2/3 \(parallel sessions A/B\)) Tj
+T*
+([23:35:16] [OUT] [LAB7-A] Changed database context to 'Lab7'.) Tj
+T*
+([23:35:16] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:16] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:16] [OUT] [LAB7-A] -----------) Tj
+T*
+([23:35:16] [OUT] [LAB7-A]           0) Tj
+T*
+([23:35:16] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:16] [OUT] [LAB7-B] Changed database context to 'Lab7'.) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1377 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([23:35:16] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:16] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:16] [OUT] [LAB7-B] -----------) Tj
+T*
+([23:35:16] [OUT] [LAB7-B]           1) Tj
+T*
+([23:35:16] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:16] [OUT] [23:35:16] [WARN] Deadlock not detected in this attempt, retrying...) Tj
+T*
+([23:35:16] [OUT] [23:35:16] [STEP] Lab7 deadlock simulation attempt 3/3 \(parallel sessions A/B\)) Tj
+T*
+([23:35:17] [OUT] [LAB7-A] Changed database context to 'Lab7'.) Tj
+T*
+([23:35:17] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:17] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:17] [OUT] [LAB7-A] -----------) Tj
+T*
+([23:35:17] [OUT] [LAB7-A]           0) Tj
+T*
+([23:35:17] [OUT] [LAB7-A] \(1 rows affected\)) Tj
+T*
+([23:35:17] [OUT] [LAB7-B] Changed database context to 'Lab7'.) Tj
+T*
+([23:35:17] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:17] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:17] [OUT] [LAB7-B] -----------) Tj
+T*
+([23:35:17] [OUT] [LAB7-B]           1) Tj
+T*
+([23:35:17] [OUT] [LAB7-B] \(1 rows affected\)) Tj
+T*
+([23:35:17] [OUT] [23:35:17] [WARN] Deadlock not detected in this attempt, retrying...) Tj
+T*
+([23:35:17] [OUT] [23:35:17] [ERROR] ?? ??????? ???????????? ?????? ????? ?????????? ???????. ??????? ?????????) Tj
+T*
+(??? ?????? ?????? A/B.) Tj
+T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000004042 00000 n 
+0000000195 00000 n 
+0000008807 00000 n 
+0000004168 00000 n 
+0000010361 00000 n 
+0000008933 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+10487
+%%EOF

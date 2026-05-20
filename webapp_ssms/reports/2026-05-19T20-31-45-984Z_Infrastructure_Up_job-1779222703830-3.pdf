@@ -1,0 +1,140 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 2799 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Infrastructure Up) Tj
+T*
+(Lab: n/a) Tj
+T*
+(Job ID: job-1779222703830-3) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 2.154) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action up) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "up"?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([23:31:44] [ERR]  Network 2_mirror_net Creating ) Tj
+T*
+([23:31:44] [ERR]  Network 2_mirror_net Created ) Tj
+T*
+([23:31:44] [ERR]  Container sql1 Creating ) Tj
+T*
+([23:31:44] [ERR]  Container sql3 Creating ) Tj
+T*
+([23:31:44] [ERR]  Container sql2 Creating ) Tj
+T*
+([23:31:44] [ERR]  Container mailhog Creating ) Tj
+T*
+([23:31:44] [ERR]  Container sql3 Created ) Tj
+T*
+([23:31:44] [ERR]  Container mailhog Created ) Tj
+T*
+([23:31:44] [ERR]  Container sql1 Created ) Tj
+T*
+([23:31:44] [ERR]  Container sql2 Created ) Tj
+T*
+([23:31:44] [ERR]  Container mailhog Starting ) Tj
+T*
+([23:31:44] [ERR]  Container sql1 Starting ) Tj
+T*
+([23:31:44] [ERR]  Container sql2 Starting ) Tj
+T*
+([23:31:44] [ERR]  Container sql3 Starting ) Tj
+T*
+([23:31:45] [ERR]  Container sql2 Started ) Tj
+T*
+([23:31:45] [ERR] Error response from daemon: failed to set up container networking: driver failed programming ) Tj
+T*
+(external connectivity on endpoint sql3 \(ef4604e847664d0344ff0925b0e5eb110cac33ea96d28bf5fa20bb634261a6a0\): Bin) Tj
+T*
+(d for 0.0.0.0:14333 failed: port is already allocated) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([23:31:44] [OUT] [23:31:44] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([23:31:44] [ERR]  Network 2_mirror_net Creating ) Tj
+T*
+([23:31:44] [ERR]  Network 2_mirror_net Created ) Tj
+T*
+([23:31:44] [ERR]  Container sql1 Creating ) Tj
+T*
+([23:31:44] [ERR]  Container sql3 Creating ) Tj
+T*
+([23:31:44] [ERR]  Container sql2 Creating ) Tj
+T*
+([23:31:44] [ERR]  Container mailhog Creating ) Tj
+T*
+([23:31:44] [ERR]  Container sql3 Created ) Tj
+T*
+([23:31:44] [ERR]  Container mailhog Created ) Tj
+T*
+([23:31:44] [ERR]  Container sql1 Created ) Tj
+T*
+([23:31:44] [ERR]  Container sql2 Created ) Tj
+T*
+([23:31:44] [ERR]  Container mailhog Starting ) Tj
+T*
+([23:31:44] [ERR]  Container sql1 Starting ) Tj
+T*
+([23:31:44] [ERR]  Container sql2 Starting ) Tj
+T*
+([23:31:44] [ERR]  Container sql3 Starting ) Tj
+T*
+([23:31:45] [ERR]  Container sql2 Started ) Tj
+T*
+([23:31:45] [ERR] Error response from daemon: failed to set up container networking: driver failed programming ) Tj
+T*
+(external connectivity on endpoint sql3 \(ef4604e847664d0344ff0925b0e5eb110cac33ea96d28bf5fa20bb634261a6a0\): Bin) Tj
+T*
+(d for 0.0.0.0:14333 failed: port is already allocated) Tj
+T*
+([23:31:45] [OUT] [23:31:45] [ERROR] ?????? docker compose: up -d sql1 sql2 sql3 mailhog) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000003033 00000 n 
+0000000183 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3159
+%%EOF

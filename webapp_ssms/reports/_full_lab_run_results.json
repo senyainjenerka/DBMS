@@ -1,0 +1,86 @@
+﻿[
+    {
+        "Step":  "lab1",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778537730553)\/",
+        "Ended":  "\/Date(1778537735307)\/",
+        "Seconds":  4.75
+    },
+    {
+        "Step":  "lab2",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778537735318)\/",
+        "Ended":  "\/Date(1778537746592)\/",
+        "Seconds":  11.27
+    },
+    {
+        "Step":  "lab3",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778537746593)\/",
+        "Ended":  "\/Date(1778537750023)\/",
+        "Seconds":  3.43
+    },
+    {
+        "Step":  "lab4",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778537750025)\/",
+        "Ended":  "\/Date(1778537779173)\/",
+        "Seconds":  29.15
+    },
+    {
+        "Step":  "lab5_logshipping_sync",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778537779174)\/",
+        "Ended":  "\/Date(1778537798040)\/",
+        "Seconds":  18.87
+    },
+    {
+        "Step":  "lab5_replication",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778537798042)\/",
+        "Ended":  "\/Date(1778537985995)\/",
+        "Seconds":  187.95
+    },
+    {
+        "Step":  "lab5_mirroring",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778537985997)\/",
+        "Ended":  "\/Date(1778538043445)\/",
+        "Seconds":  57.45
+    },
+    {
+        "Step":  "lab6",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778538043448)\/",
+        "Ended":  "\/Date(1778538049519)\/",
+        "Seconds":  6.07
+    },
+    {
+        "Step":  "lab7",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778538049521)\/",
+        "Ended":  "\/Date(1778538090857)\/",
+        "Seconds":  41.34
+    },
+    {
+        "Step":  "lab7_deadlock_demo",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778538090859)\/",
+        "Ended":  "\/Date(1778538128719)\/",
+        "Seconds":  37.86
+    },
+    {
+        "Step":  "lab8",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778538128722)\/",
+        "Ended":  "\/Date(1778538194889)\/",
+        "Seconds":  66.17
+    },
+    {
+        "Step":  "ticket_restore_import",
+        "ExitCode":  0,
+        "Started":  "\/Date(1778538194891)\/",
+        "Ended":  "\/Date(1778538212040)\/",
+        "Seconds":  17.15
+    }
+]

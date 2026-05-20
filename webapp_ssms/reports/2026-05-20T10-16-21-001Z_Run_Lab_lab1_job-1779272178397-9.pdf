@@ -1,0 +1,183 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [4 0 R 6 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 3748 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run Lab: lab1) Tj
+T*
+(Lab: lab1) Tj
+T*
+(Job ID: job-1779272178397-9) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 2.603) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action run-) Tj
+T*
+(lab -Lab lab1) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-lab",?  "lab": "lab1",?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([13:16:19] [ERR]  Container mailhog Running ) Tj
+T*
+([13:16:19] [ERR]  Container sql3 Running ) Tj
+T*
+([13:16:19] [ERR]  Container sql1 Running ) Tj
+T*
+([13:16:19] [ERR]  Container sql2 Running ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([13:16:19] [OUT] [13:16:19] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([13:16:19] [ERR]  Container mailhog Running ) Tj
+T*
+([13:16:19] [ERR]  Container sql3 Running ) Tj
+T*
+([13:16:19] [ERR]  Container sql1 Running ) Tj
+T*
+([13:16:19] [ERR]  Container sql2 Running ) Tj
+T*
+([13:16:19] [OUT] [13:16:19] [INFO] SQL ready: sql1) Tj
+T*
+([13:16:20] [OUT] [13:16:20] [INFO] SQL ready: sql2) Tj
+T*
+([13:16:20] [OUT] [13:16:20] [INFO] SQL ready: sql3) Tj
+T*
+([13:16:20] [OUT] [13:16:20] [STEP] ???????? lab1/SQLFile1.sql) Tj
+T*
+([13:16:20] [OUT] current_server_name                                                                          ) Tj
+T*
+(                            expected_alias) Tj
+T*
+([13:16:20] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- --------------) Tj
+T*
+([13:16:20] [OUT] 32850165_SK_A                                                                                ) Tj
+T*
+(                            32850165_SK_A ) Tj
+T*
+([13:16:20] [OUT] \(1 rows affected\)) Tj
+T*
+([13:16:20] [OUT] sql_server_version                                                                           ) Tj
+T*
+(                           ) Tj
+T*
+([13:16:20] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(---------------------------) Tj
+T*
+([13:16:20] [OUT] Microsoft SQL Server 2022 \(RTM-CU24\) \(KB5080999\) - 16.0.4245.2 \(X64\) ) Tj
+T*
+([13:16:20] [OUT] ?Feb 25 2026 15:01:38 ) Tj
+T*
+([13:16:20] [OUT] ?Copyright \(C\) 2022 Microso) Tj
+T*
+([13:16:20] [OUT] \(1 rows affected\)) Tj
+T*
+([13:16:20] [OUT] [13:16:20] [INFO] ??????: SQLFile1.sql) Tj
+T*
+([13:16:20] [OUT] [13:16:20] [STEP] ???????? lab1/SQLFile2.sql) Tj
+T*
+([13:16:20] [OUT] current_server_name                                                                          ) Tj
+T*
+(                            expected_alias) Tj
+T*
+([13:16:20] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------- --------------) Tj
+T*
+([13:16:20] [OUT] 32850165_SK_B                                                                                ) Tj
+T*
+(                            32850165_SK_B ) Tj
+T*
+([13:16:20] [OUT] \(1 rows affected\)) Tj
+T*
+([13:16:20] [OUT] sql_server_version                                                                           ) Tj
+T*
+(                           ) Tj
+T*
+([13:16:20] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(---------------------------) Tj
+T*
+([13:16:20] [OUT] Microsoft SQL Server 2022 \(RTM-CU24\) \(KB5080999\) - 16.0.4245.2 \(X64\) ) Tj
+T*
+([13:16:20] [OUT] ?Feb 25 2026 15:01:38 ) Tj
+T*
+([13:16:20] [OUT] ?Copyright \(C\) 2022 Microso) Tj
+T*
+([13:16:20] [OUT] \(1 rows affected\)) Tj
+T*
+([13:16:20] [OUT] [13:16:20] [INFO] ??????: SQLFile2.sql) Tj
+T*
+([13:16:20] [OUT] [13:16:20] [STEP] ???????? lab1/?????.sql) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 374 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([13:16:20] [OUT] Changed database context to 'master'.) Tj
+T*
+([13:16:20] [OUT] Msg 3724, Level 16, State 3, Server 32850165_SK_A, Line 5) Tj
+T*
+([13:16:20] [OUT] Cannot drop the database 'bookstore' because it is being used for replication.) Tj
+T*
+([13:16:20] [OUT] [13:16:20] [ERROR] sqlcmd ?????????? ? ??????? ? ?????????? 'sql1'.) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000003988 00000 n 
+0000000189 00000 n 
+0000004538 00000 n 
+0000004114 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4664
+%%EOF

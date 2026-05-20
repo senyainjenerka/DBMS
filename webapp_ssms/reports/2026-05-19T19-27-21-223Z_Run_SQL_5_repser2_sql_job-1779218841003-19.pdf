@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 1351 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run SQL: ???????/??????? ???? 5/repser2.sql) Tj
+T*
+(Lab: ???????) Tj
+T*
+(Job ID: job-1779218841003-19) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 0.22) Tj
+T*
+(Command: docker exec -i sql3 /opt/mssql-tools18/bin/sqlcmd -C -S localhost,1433 -U sa -P *** -d bookstore -f 6) Tj
+T*
+(5001 -b -r1) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-script-sql",?  "relativePath": "???????/??????? ???? 5/repser2.sql",?  "connection": {?    "s) Tj
+T*
+(erver": "localhost",?    "port": 1433,?    "connectionMode": "container",?    "container": "sql3",?    "databa) Tj
+T*
+(se": "bookstore",?    "login": "sa",?    "password": "***"?  },?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([22:27:21] [ERR] Sqlcmd: Error: Microsoft ODBC Driver 18 for SQL Server : Cannot open database "bookstore" req) Tj
+T*
+(uested by the login. The login failed..) Tj
+T*
+([22:27:21] [ERR] Sqlcmd: Error: Microsoft ODBC Driver 18 for SQL Server : Login failed for user 'sa'..) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([22:27:21] [ERR] Sqlcmd: Error: Microsoft ODBC Driver 18 for SQL Server : Cannot open database "bookstore" req) Tj
+T*
+(uested by the login. The login failed..) Tj
+T*
+([22:27:21] [ERR] Sqlcmd: Error: Microsoft ODBC Driver 18 for SQL Server : Login failed for user 'sa'..) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000001585 00000 n 
+0000000183 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1711
+%%EOF

@@ -1,0 +1,209 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [4 0 R 6 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 3378 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run Lab: lab2) Tj
+T*
+(Lab: lab2) Tj
+T*
+(Job ID: job-1779275202970-22) Tj
+T*
+(Status: failed) Tj
+T*
+(Exit Code: 1) Tj
+T*
+(Duration Seconds: 10.312) Tj
+T*
+(Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\\univercity\\???? 2\\lab_control.ps1 -Action run-) Tj
+T*
+(lab -Lab lab2) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-lab",?  "lab": "lab2",?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([14:06:44] [ERR]  Container sql1 Running ) Tj
+T*
+([14:06:44] [ERR]  Container mailhog Running ) Tj
+T*
+([14:06:44] [ERR]  Container sql2 Running ) Tj
+T*
+([14:06:44] [ERR]  Container sql3 Running ) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([14:06:43] [OUT] [14:06:43] [STEP] ???????? ?????????????? \(sql1/sql2/sql3/mailhog\)...) Tj
+T*
+([14:06:44] [ERR]  Container sql1 Running ) Tj
+T*
+([14:06:44] [ERR]  Container mailhog Running ) Tj
+T*
+([14:06:44] [ERR]  Container sql2 Running ) Tj
+T*
+([14:06:44] [ERR]  Container sql3 Running ) Tj
+T*
+([14:06:44] [OUT] [14:06:44] [INFO] SQL ready: sql1) Tj
+T*
+([14:06:44] [OUT] [14:06:44] [INFO] SQL ready: sql2) Tj
+T*
+([14:06:44] [OUT] [14:06:44] [INFO] SQL ready: sql3) Tj
+T*
+([14:06:44] [OUT] [14:06:44] [WARN] ProjectDB_Lab2 state is ''. ForceRecreate=true: ???????? ?????? ???????????) Tj
+T*
+(??? baseline ??? lab2...) Tj
+T*
+([14:06:45] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:06:45] [OUT] [14:06:45] [WARN] ?????? ????????????? ????? ProjectDB_Lab2 ?? data/adddata...) Tj
+T*
+([14:06:45] [OUT] [14:06:45] [STEP] ???????? lab2/SQLQuery1.sql) Tj
+T*
+([14:06:50] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:06:50] [OUT] 5 percent processed.) Tj
+T*
+([14:06:50] [OUT] 10 percent processed.) Tj
+T*
+([14:06:50] [OUT] 15 percent processed.) Tj
+T*
+([14:06:50] [OUT] 20 percent processed.) Tj
+T*
+([14:06:50] [OUT] 25 percent processed.) Tj
+T*
+([14:06:50] [OUT] 30 percent processed.) Tj
+T*
+([14:06:50] [OUT] 35 percent processed.) Tj
+T*
+([14:06:50] [OUT] 40 percent processed.) Tj
+T*
+([14:06:50] [OUT] 45 percent processed.) Tj
+T*
+([14:06:50] [OUT] 50 percent processed.) Tj
+T*
+([14:06:50] [OUT] 55 percent processed.) Tj
+T*
+([14:06:50] [OUT] 60 percent processed.) Tj
+T*
+([14:06:50] [OUT] 65 percent processed.) Tj
+T*
+([14:06:50] [OUT] 70 percent processed.) Tj
+T*
+([14:06:50] [OUT] 75 percent processed.) Tj
+T*
+([14:06:50] [OUT] 80 percent processed.) Tj
+T*
+([14:06:50] [OUT] 85 percent processed.) Tj
+T*
+([14:06:50] [OUT] 90 percent processed.) Tj
+T*
+([14:06:50] [OUT] 95 percent processed.) Tj
+T*
+([14:06:50] [OUT] 100 percent processed.) Tj
+T*
+([14:06:50] [OUT] Processed 880 pages for database 'ProjectDB_Lab2', file 'bookstore' on file 1.) Tj
+T*
+([14:06:50] [OUT] Processed 2 pages for database 'ProjectDB_Lab2', file 'bookstore_log' on file 1.) Tj
+T*
+([14:06:50] [OUT] RESTORE DATABASE successfully processed 882 pages in 0.577 seconds \(11.935 MB/sec\).) Tj
+T*
+([14:06:50] [OUT] [14:06:50] [INFO] ??????: SQLQuery1.sql) Tj
+T*
+([14:06:50] [OUT] [14:06:50] [STEP] ???????? lab2/SQLQuery3.sql) Tj
+T*
+([14:06:50] [OUT] Changed database context to 'master'.) Tj
+T*
+([14:06:50] [OUT] The file "tempdev" has been modified in the system catalog. The new path will be used the nex) Tj
+T*
+(t time the database is started.) Tj
+T*
+([14:06:50] [OUT] The file "templog" has been modified in the system catalog. The new path will be used the nex) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1194 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(t time the database is started.) Tj
+T*
+([14:06:50] [OUT] [14:06:50] [INFO] ??????: SQLQuery3.sql) Tj
+T*
+([14:06:50] [OUT] [14:06:50] [STEP] ???????? lab2/SQLQuery5.sql) Tj
+T*
+([14:06:51] [OUT] Changed database context to 'ProjectDB_Lab2'.) Tj
+T*
+([14:06:51] [OUT] [14:06:51] [INFO] ??????: SQLQuery5.sql) Tj
+T*
+([14:06:51] [OUT] [14:06:51] [STEP] ???????? lab2/SQLQuery6.sql) Tj
+T*
+([14:06:51] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:06:51] [OUT] [14:06:51] [INFO] ??????: SQLQuery6.sql) Tj
+T*
+([14:06:51] [OUT] [14:06:51] [STEP] ???????? lab2/SQLQuery7.sql) Tj
+T*
+([14:06:52] [OUT] [14:06:52] [INFO] ??????: SQLQuery7.sql) Tj
+T*
+([14:06:52] [OUT] [14:06:52] [STEP] ???????? lab2/SQLQuery7.1.sql) Tj
+T*
+([14:06:53] [OUT] [14:06:53] [INFO] ??????: SQLQuery7.1.sql) Tj
+T*
+([14:06:53] [OUT] [14:06:53] [STEP] ???????? lab2/SQLQuery8.sql) Tj
+T*
+([14:06:53] [OUT] Changed database context to 'bookstore'.) Tj
+T*
+([14:06:53] [OUT] Msg 102, Level 15, State 1, Server 32850165_SK_A, Line 11) Tj
+T*
+([14:06:53] [OUT] Incorrect syntax near 'QUOTENAME'.) Tj
+T*
+([14:06:53] [OUT] [14:06:53] [ERROR] sqlcmd ?????????? ? ??????? ? ?????????? 'sql1'.) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000003618 00000 n 
+0000000189 00000 n 
+0000004989 00000 n 
+0000003744 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5115
+%%EOF

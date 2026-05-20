@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 2270 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run SQL: ???????/??????? ???? 5/mirroringser1.sql) Tj
+T*
+(Lab: ???????) Tj
+T*
+(Job ID: job-1779218913655-20) Tj
+T*
+(Status: success) Tj
+T*
+(Exit Code: 0) Tj
+T*
+(Duration Seconds: 5.344) Tj
+T*
+(Command: docker exec -i sql1 /opt/mssql-tools18/bin/sqlcmd -C -S localhost,1433 -U sa -P *** -d master -f 6500) Tj
+T*
+(1 -b -r1) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-script-sql",?  "relativePath": "???????/??????? ???? 5/mirroringser1.sql",?  "connection": {?) Tj
+T*
+(    "server": "localhost",?    "port": 1433,?    "connectionMode": "container",?    "container": "sql1",?    ") Tj
+T*
+(database": "master",?    "login": "sa",?    "password": "***"?  },?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([22:28:33] [ERR] Changed database context to 'master'.) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([22:28:33] [ERR] Changed database context to 'master'.) Tj
+T*
+([22:28:38] [OUT] server_name                                                                                  ) Tj
+T*
+(                                    name                                                                      ) Tj
+T*
+(                                                       state_desc                                             ) Tj
+T*
+(      role_desc                                                   ) Tj
+T*
+([22:28:38] [OUT] ---------------------------------------------------------------------------------------------) Tj
+T*
+(----------------------------------- --------------------------------------------------------------------------) Tj
+T*
+(------------------------------------------------------ -------------------------------------------------------) Tj
+T*
+(----- ------------------------------------------------------------) Tj
+T*
+([22:28:38] [OUT] 32850165_SK_A                                                                                ) Tj
+T*
+(                                    Mirroring                                                                 ) Tj
+T*
+(                                                       STARTED                                                ) Tj
+T*
+(      PARTNER                                                     ) Tj
+T*
+([22:28:38] [OUT] \(1 rows affected\)) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000002504 00000 n 
+0000000183 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2630
+%%EOF

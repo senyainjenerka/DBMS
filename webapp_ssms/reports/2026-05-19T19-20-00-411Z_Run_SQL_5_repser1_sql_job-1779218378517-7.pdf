@@ -1,0 +1,958 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 7 /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 3712 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(Detailed Job Report: Run SQL: ???????/??????? ???? 5/repser1.sql) Tj
+T*
+(Lab: ???????) Tj
+T*
+(Job ID: job-1779218378517-7) Tj
+T*
+(Status: success) Tj
+T*
+(Exit Code: 0) Tj
+T*
+(Duration Seconds: 21.894) Tj
+T*
+(Command: docker exec -i sql1 /opt/mssql-tools18/bin/sqlcmd -C -S localhost,1433 -U sa -P *** -d master -f 6500) Tj
+T*
+(1 -b -r1) Tj
+T*
+() Tj
+T*
+(Metadata:) Tj
+T*
+({?  "type": "run-script-sql",?  "relativePath": "???????/??????? ???? 5/repser1.sql",?  "connection": {?    "s) Tj
+T*
+(erver": "localhost",?    "port": 1433,?    "connectionMode": "container",?    "container": "sql1",?    "databa) Tj
+T*
+(se": "master",?    "login": "sa"?  },?  "parameters": {}?}) Tj
+T*
+() Tj
+T*
+(Error Excerpts:) Tj
+T*
+([22:19:47] [ERR] Creating table MSreplservers) Tj
+T*
+([22:19:47] [ERR] Creating view MSsysservers_replservers) Tj
+T*
+([22:19:47] [ERR] Creating table MSredirected_publishers) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_version) Tj
+T*
+([22:19:47] [ERR] Creating table MSpublisher_databases) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSpublisher_databases) Tj
+T*
+([22:19:47] [ERR] Creating table MSpublications) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSpublications) Tj
+T*
+([22:19:47] [ERR] Creating table MSarticles) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSarticles) Tj
+T*
+([22:19:47] [ERR] Creating table MSsubscriptions) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSsubscirptions) Tj
+T*
+([22:19:47] [ERR] Creating index iMSsubscriptions) Tj
+T*
+([22:19:47] [ERR] Creating index iMSsubscriptions2) Tj
+T*
+([22:19:47] [ERR] Creating table MSmerge_subscriptions) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSmerge_subscriptions) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_transactions) Tj
+T*
+([22:19:47] [ERR] Creating clustered index usMSrepl_transactions) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_commands) Tj
+T*
+([22:19:47] [ERR] Creating clusterd index ucMSrepl_commands) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_orginators) Tj
+T*
+([22:19:47] [ERR] Creating clustered index usMSrepl_originators) Tj
+T*
+([22:19:47] [ERR] Creating table MSsubscriber_info) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSsubscriber_info) Tj
+T*
+([22:19:47] [ERR] Creating table MSsubscriber_schedule) Tj
+T*
+([22:19:47] [ERR] Creating table MSsnapshot_history) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSsnapshot_history) Tj
+T*
+([22:19:47] [ERR] Creating table MSlogreader_history) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSlogreader_history) Tj
+T*
+([22:19:47] [ERR] Creating table MSdistribution_history) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSdistribution_history) Tj
+T*
+([22:19:47] [ERR] Creating table MSsnapshot_agents) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSsnapshot_agents) Tj
+T*
+([22:19:47] [ERR] Creatingindex iMSsnapshot_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSlogreader_agents) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSlogreader_agents) Tj
+T*
+([22:19:47] [ERR] Creatingindex iMSlogreader_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSdistribution_agents) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSdistribution_agents) Tj
+T*
+([22:19:47] [ERR] Creatingindex iMSdistribution_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSmerge_agents) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSmerge_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_identity_range) Tj
+T*
+([22:19:47] [ERR] Creating table MSpublication_access) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSpublication_access) Tj
+T*
+([22:19:47] [ERR] Creating table MSqreader_agents) Tj
+T*
+([22:19:47] [ERR] Creating unique index ucMSqreader_agents) Tj
+T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3552 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([22:19:47] [ERR] Creating table MSqreader_history) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSqreader_history) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_backup_lsns) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSrepl_backup_lsns) Tj
+T*
+([22:19:47] [ERR] Creating table MSpublicationthresholds) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucmspublicationthresholds) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishers) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishertables) Tj
+T*
+([22:19:47] [ERR] Creating table IHarticles) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishercolumns) Tj
+T*
+([22:19:47] [ERR] Creating table IHcolumns) Tj
+T*
+([22:19:47] [ERR] Creating table IHindextypes) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublisherindexes) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishercolumnindexes) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublications) Tj
+T*
+([22:19:47] [ERR] Creating table IHextendedArticleView) Tj
+T*
+([22:19:47] [ERR] Creating table IHconstrainttypes) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublisherconstraints) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishercolumnconstraints) Tj
+T*
+([22:19:47] [ERR] Creating table IHsubscriptions) Tj
+T*
+([22:19:47] [ERR] Creating table sysschemaarticles) Tj
+T*
+([22:19:47] [ERR] Creating table MScached_peer_lsns) Tj
+T*
+([22:19:47] [ERR] Creating view IHextendedSubscriptionView) Tj
+T*
+([22:19:47] [ERR] Creating view syssubscriptions) Tj
+T*
+([22:19:47] [ERR] Creating view syspublications) Tj
+T*
+([22:19:47] [ERR] Creating view sysarticles) Tj
+T*
+([22:19:47] [ERR] Creating view sysarticlecolumns) Tj
+T*
+([22:19:47] [ERR] Creating view IHsyscolumns) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_agent_jobs) Tj
+T*
+([22:19:47] [ERR] Creating table MSnosyncsubsetup) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Dropping all distribution stored procedures and functions that are now in resource or are obs) Tj
+T*
+(olete) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Dropping all distribution stored procedures and functions that are created locally) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Creating 'fn_MSmask_agent_type'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSset_syncstate'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSadd_repl_commands27'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSadd_replcmds'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSremove_published_jobs'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSsubscription_cleanup'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSdelete_dodelete'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSdelete_publisherdb_trans'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSmaximum_cleanup_seqno'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSdistribution_delete'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSdistribution_cleanup'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MShistory_cleanup'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSget_repl_version'.) Tj
+T*
+([22:19:47] [ERR] Creating view MSdistribution_status) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSlog_agent_cancel'.) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Adding user 'guest'.) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Adding role 'replmonitor'.) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Configuration option 'allow updates' changed from 1 to 0. Run the RECONFIGURE statement to in) Tj
+T*
+(stall.) Tj
+T*
+([22:19:47] [ERR] Changed database context to 'bookstore'.) Tj
+T*
+([22:19:52] [ERR] Job '32850165_SK_A-bookstore-1' started successfully.) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4306 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([22:19:52] [ERR] Warning: The logreader agent job has been implicitly created and will run under the SQL Serve) Tj
+T*
+(r Agent Service Account.) Tj
+T*
+([22:19:54] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:19:54] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] Job '32850165_SK_A-bookstore-Pub_Lab5-SQL3-3' started successfully.) Tj
+T*
+([22:20:00] [ERR] Warning: The distribution agent job has been implicitly created and will run under the SQL Se) Tj
+T*
+(rver Agent Service Account.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] Job '32850165_SK_A-bookstore-Pub_Lab5-SQL3-3' started successfully.) Tj
+T*
+([22:20:00] [ERR] Job '32850165_SK_A-bookstore-Pub_Lab5-1' started successfully.) Tj
+T*
+([22:20:00] [ERR] Changed database context to 'bookstore'.) Tj
+T*
+() Tj
+T*
+(Last Logs:) Tj
+T*
+([22:19:38] [ERR] Changed database context to 'master'.) Tj
+T*
+([22:19:47] [ERR] Configuration option 'allow updates' changed from 0 to 1. Run the RECONFIGURE statement to in) Tj
+T*
+(stall.) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Creating distribution tables) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Creating table MSreplservers) Tj
+T*
+([22:19:47] [ERR] Creating view MSsysservers_replservers) Tj
+T*
+([22:19:47] [ERR] Creating table MSredirected_publishers) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_version) Tj
+T*
+([22:19:47] [ERR] Creating table MSpublisher_databases) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSpublisher_databases) Tj
+T*
+([22:19:47] [ERR] Creating table MSpublications) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSpublications) Tj
+T*
+([22:19:47] [ERR] Creating table MSarticles) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSarticles) Tj
+T*
+([22:19:47] [ERR] Creating table MSsubscriptions) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSsubscirptions) Tj
+T*
+([22:19:47] [ERR] Creating index iMSsubscriptions) Tj
+T*
+([22:19:47] [ERR] Creating index iMSsubscriptions2) Tj
+T*
+([22:19:47] [ERR] Creating table MSmerge_subscriptions) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSmerge_subscriptions) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_transactions) Tj
+T*
+([22:19:47] [ERR] Creating clustered index usMSrepl_transactions) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_commands) Tj
+T*
+([22:19:47] [ERR] Creating clusterd index ucMSrepl_commands) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_orginators) Tj
+T*
+([22:19:47] [ERR] Creating clustered index usMSrepl_originators) Tj
+T*
+([22:19:47] [ERR] Creating table MSsubscriber_info) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSsubscriber_info) Tj
+T*
+([22:19:47] [ERR] Creating table MSsubscriber_schedule) Tj
+T*
+([22:19:47] [ERR] Creating table MSsnapshot_history) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSsnapshot_history) Tj
+T*
+([22:19:47] [ERR] Creating table MSlogreader_history) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSlogreader_history) Tj
+T*
+([22:19:47] [ERR] Creating table MSdistribution_history) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSdistribution_history) Tj
+T*
+([22:19:47] [ERR] Creating table MSsnapshot_agents) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSsnapshot_agents) Tj
+T*
+([22:19:47] [ERR] Creatingindex iMSsnapshot_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSlogreader_agents) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSlogreader_agents) Tj
+T*
+([22:19:47] [ERR] Creatingindex iMSlogreader_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSdistribution_agents) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSdistribution_agents) Tj
+T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3643 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([22:19:47] [ERR] Creatingindex iMSdistribution_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSmerge_agents) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSmerge_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_identity_range) Tj
+T*
+([22:19:47] [ERR] Creating table MSpublication_access) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSpublication_access) Tj
+T*
+([22:19:47] [ERR] Creating table MSqreader_agents) Tj
+T*
+([22:19:47] [ERR] Creating unique index ucMSqreader_agents) Tj
+T*
+([22:19:47] [ERR] Creating table MSqreader_history) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSqreader_history) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_backup_lsns) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucMSrepl_backup_lsns) Tj
+T*
+([22:19:47] [ERR] Creating table MSpublicationthresholds) Tj
+T*
+([22:19:47] [ERR] Creating clustered index ucmspublicationthresholds) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishers) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishertables) Tj
+T*
+([22:19:47] [ERR] Creating table IHarticles) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishercolumns) Tj
+T*
+([22:19:47] [ERR] Creating table IHcolumns) Tj
+T*
+([22:19:47] [ERR] Creating table IHindextypes) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublisherindexes) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishercolumnindexes) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublications) Tj
+T*
+([22:19:47] [ERR] Creating table IHextendedArticleView) Tj
+T*
+([22:19:47] [ERR] Creating table IHconstrainttypes) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublisherconstraints) Tj
+T*
+([22:19:47] [ERR] Creating table IHpublishercolumnconstraints) Tj
+T*
+([22:19:47] [ERR] Creating table IHsubscriptions) Tj
+T*
+([22:19:47] [ERR] Creating table sysschemaarticles) Tj
+T*
+([22:19:47] [ERR] Creating table MScached_peer_lsns) Tj
+T*
+([22:19:47] [ERR] Creating view IHextendedSubscriptionView) Tj
+T*
+([22:19:47] [ERR] Creating view syssubscriptions) Tj
+T*
+([22:19:47] [ERR] Creating view syspublications) Tj
+T*
+([22:19:47] [ERR] Creating view sysarticles) Tj
+T*
+([22:19:47] [ERR] Creating view sysarticlecolumns) Tj
+T*
+([22:19:47] [ERR] Creating view IHsyscolumns) Tj
+T*
+([22:19:47] [ERR] Creating table MSrepl_agent_jobs) Tj
+T*
+([22:19:47] [ERR] Creating table MSnosyncsubsetup) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Dropping all distribution stored procedures and functions that are now in resource or are obs) Tj
+T*
+(olete) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Dropping all distribution stored procedures and functions that are created locally) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Creating 'fn_MSmask_agent_type'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSset_syncstate'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSadd_repl_commands27'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSadd_replcmds'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSremove_published_jobs'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSsubscription_cleanup'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSdelete_dodelete'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSdelete_publisherdb_trans'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSmaximum_cleanup_seqno'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSdistribution_delete'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSdistribution_cleanup'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MShistory_cleanup'.) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSget_repl_version'.) Tj
+T*
+([22:19:47] [ERR] Creating view MSdistribution_status) Tj
+T*
+([22:19:47] [ERR] Creating 'sp_MSlog_agent_cancel'.) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Adding user 'guest'.) Tj
+T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 6165 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Adding role 'replmonitor'.) Tj
+T*
+([22:19:47] [ERR]  ) Tj
+T*
+([22:19:47] [ERR] Configuration option 'allow updates' changed from 1 to 0. Run the RECONFIGURE statement to in) Tj
+T*
+(stall.) Tj
+T*
+([22:19:47] [ERR] Changed database context to 'bookstore'.) Tj
+T*
+([22:19:52] [ERR] Job '32850165_SK_A-bookstore-1' started successfully.) Tj
+T*
+([22:19:52] [ERR] Warning: The logreader agent job has been implicitly created and will run under the SQL Serve) Tj
+T*
+(r Agent Service Account.) Tj
+T*
+([22:19:54] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:19:54] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] Job '32850165_SK_A-bookstore-Pub_Lab5-SQL3-3' started successfully.) Tj
+T*
+([22:20:00] [ERR] Warning: The distribution agent job has been implicitly created and will run under the SQL Se) Tj
+T*
+(rver Agent Service Account.) Tj
+T*
+([22:20:00] [ERR] DBCC execution completed. If DBCC printed error messages, contact your system administrator.) Tj
+T*
+([22:20:00] [ERR] Job '32850165_SK_A-bookstore-Pub_Lab5-SQL3-3' started successfully.) Tj
+T*
+([22:20:00] [ERR] Job '32850165_SK_A-bookstore-Pub_Lab5-1' started successfully.) Tj
+T*
+([22:20:00] [ERR] Changed database context to 'bookstore'.) Tj
+T*
+([22:20:00] [OUT] \(1 rows affected\)) Tj
+T*
+([22:20:00] [OUT] user_id     email                                                                            ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 password_hash                                ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user_type            first_name                                                               ) Tj
+T*
+(                            last_name                                                                         ) Tj
+T*
+(                   created_at                             is_email_verified email_verified_at                 ) Tj
+T*
+(    ) Tj
+T*
+([22:20:00] [OUT] ----------- ---------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(---------------------------------------------------------------- ---------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(--------------------------------------------------------------------------------------------------------------) Tj
+T*
+(--------------- -------------------- -------------------------------------------------------------------------) Tj
+T*
+(--------------------------- ----------------------------------------------------------------------------------) Tj
+T*
+(------------------ -------------------------------------- ----------------- ----------------------------------) Tj
+T*
+(----) Tj
+T*
+([22:20:00] [OUT]           1 john.doe@gmail.com                                                               ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 hashedpass123!                               ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user                 John                                                                     ) Tj
+T*
+(                            Doe                                                                               ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:20:00] [OUT]           2 anna.smith@yahoo.com                                                             ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 secure456#                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 6773 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user                 Anna                                                                     ) Tj
+T*
+(                            Smith                                                                             ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:20:00] [OUT]           3 maria.writer@bk.ru                                                               ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 authorpass789                                ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                author               Maria                                                                    ) Tj
+T*
+(                            Ivanova                                                                           ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:20:00] [OUT]           4 alex.author@gmail.com                                                            ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 writer2025!                                  ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                author               Alex                                                                     ) Tj
+T*
+(                            Petrov                                                                            ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 0                                   ) Tj
+T*
+(NULL) Tj
+T*
+([22:20:00] [OUT]           5 moder@book.ru                                                                    ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 modpass321                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                moderator            Elena                                                                    ) Tj
+T*
+(                            Koval                                                                             ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:20:00] [OUT]           6 admin@bookstore.com                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 admin!2026                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                admin                Admin                                                                    ) Tj
+T*
+(                            Super                                                                             ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:20:00] [OUT]           7 kate.reader@mail.ru                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 readerpass                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user                 Kate                                                                     ) Tj
+T*
+(                            Brown                                                                             ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 0                                   ) Tj
+T*
+(NULL) Tj
+T*
+([22:20:00] [OUT]           8 victor.writer@ya.ru                                                              ) Tj
+T*
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 4770 >>
+stream
+BT
+/F1 9 Tf
+11 TL
+40 760 Td
+(                                                                                                              ) Tj
+T*
+(                                                                 victorhash                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                author               Victor                                                                   ) Tj
+T*
+(                            Lee                                                                               ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:20:00] [OUT]           9 sarah.moder@gmail.com                                                            ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 modhash999                                   ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                moderator            Sarah                                                                    ) Tj
+T*
+(                            Connor                                                                            ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 1            2026-05-19 18:10:59.310) Tj
+T*
+(0000) Tj
+T*
+([22:20:00] [OUT]          10 bob.user@hotmail.com                                                             ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 bob123456                                    ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                user                 Bob                                                                      ) Tj
+T*
+(                            Johnson                                                                           ) Tj
+T*
+(                              2026-05-19 18:10:59.3100000                 0                                   ) Tj
+T*
+(NULL) Tj
+T*
+([22:20:00] [OUT]          11 ksuha.writer@bk.ru                                                               ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                 meowmeow                                     ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                                                                                                              ) Tj
+T*
+(                author               Ksenia                                                                   ) Tj
+T*
+(                            Meownovna                                                                         ) Tj
+T*
+(                              2026-05-19 19:20:00.3900000                 1            2026-05-19 19:20:00.390) Tj
+T*
+(0000) Tj
+T*
+([22:20:00] [OUT] \(11 rows affected\)) Tj
+T*
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000155 00000 n 
+0000003986 00000 n 
+0000000223 00000 n 
+0000007715 00000 n 
+0000004112 00000 n 
+0000012198 00000 n 
+0000007841 00000 n 
+0000016019 00000 n 
+0000012324 00000 n 
+0000022364 00000 n 
+0000016147 00000 n 
+0000029317 00000 n 
+0000022492 00000 n 
+0000034267 00000 n 
+0000029445 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+34395
+%%EOF

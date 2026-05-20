@@ -1,0 +1,104 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SSMS Lite Lab Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="kicker">SQL LAB CONTROL</p>
+      <h1>SSMS Lite Studio</h1>
+    </div>
+    <div class="topbar-actions">
+      <button id="btnUp" class="btn btn-accent">Infrastructure Up</button>
+      <button id="btnDown" class="btn btn-danger">Infrastructure Down</button>
+      <button id="btnRefreshAll" class="btn">Refresh</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel explorer">
+      <div class="panel-head">
+        <h2>Lab Explorer</h2>
+      </div>
+      <div id="statusLine" class="status-line"></div>
+      <div id="labsList" class="labs-list"></div>
+      <div class="panel-head mini-head">
+        <h3>Scripts</h3>
+      </div>
+      <div id="scriptsList" class="scripts-list"></div>
+    </section>
+
+    <section class="panel workspace">
+      <div class="panel-head">
+        <h2 id="workspaceTitle">Execution Workspace</h2>
+        <button id="btnRunLab" class="btn" disabled>Run Lab</button>
+      </div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <h3>Connection</h3>
+      <div id="connectionForm" class="form-grid"></div>
+
+      <h3>Lab Parameters</h3>
+      <div id="labParamsForm" class="form-grid"></div>
+      <div id="labActions" class="lab-actions"></div>
+
+      <div class="editor-head">
+        <h3>SQL Editor</h3>
+        <div class="editor-actions">
+          <button id="btnLoadScript" class="btn">Load Script</button>
+          <button id="btnRunScript" class="btn btn-primary" disabled>Run Script</button>
+          <button id="btnRunQuery" class="btn btn-primary">Run Query</button>
+        </div>
+      </div>
+      <textarea id="sqlEditor" class="sql-editor" spellcheck="false">-- Write ad-hoc SQL here.
+SELECT @@VERSION AS SqlVersion;</textarea>
+
+      <h3>Live Log</h3>
+      <pre id="logView" class="log-view">Select a job to view logs...</pre>
+    </section>
+
+    <section class="panel monitor">
+      <div class="panel-head">
+        <h2>Jobs</h2>
+        <button id="btnRefreshJobs" class="btn">Refresh</button>
+      </div>
+      <div id="jobsList" class="jobs-list"></div>
+
+      <div class="panel-head">
+        <h2>Reports</h2>
+        <button id="btnRefreshReports" class="btn">Refresh</button>
+      </div>
+      <div id="reportsList" class="reports-list"></div>
+
+      <h3>Report Preview</h3>
+      <div class="report-preview-wrap">
+        <pre id="reportView" class="report-view">Select a report...</pre>
+        <iframe id="reportPdfFrame" class="report-pdf hidden" title="PDF Report Preview"></iframe>
+      </div>
+      <div class="report-links">
+        <a id="reportOpenLink" class="report-download hidden" href="#" target="_blank" rel="noopener">Open PDF in New Tab</a>
+        <a id="reportDownloadLink" class="report-download hidden" href="#" target="_blank" rel="noopener">Download PDF</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="toastHost" class="toast-host"></div>
+<script>
+const needed = ['statusLine','labsList','scriptsList','workspaceTitle','kpiGrid',
+  'connectionForm','labParamsForm','labActions','btnUp','btnDown','btnRefreshAll',
+  'btnRunLab','btnLoadScript','btnRunScript','btnRunQuery','btnRefreshJobs',
+  'btnRefreshReports','sqlEditor','jobsList','reportsList','logView','reportView',
+  'reportPdfFrame','reportOpenLink','reportDownloadLink','toastHost'];
+needed.forEach(id => { if (!document.getElementById(id)) console.error('MISSING:', id); });
+</script>
+  <script src="/app.js"></script>
+</body>
+</html>
